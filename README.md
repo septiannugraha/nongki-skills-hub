@@ -14,6 +14,7 @@ This repo is the **source of truth** for the skills installed via `~/.claude/ski
 | [laporan-pengawasan-bpkp](skills/laporan-pengawasan-bpkp/) | Draft, edit, and review BPKP internal audit reports (LHP/LHE/LHR) following Peraturan BPKP No. 4/2026 and IIA Global Standards; includes Python engine for automated Word (.docx) generation with multilevel numbering cascade (`A. → 1. → a. → 1)`), native Heading styles (Arial 12pt bold), 3/2/2/2.5 cm margins (left/right/top/bottom, Perban 4/2026 minimums), hanging indents, and 1.15 line pitch | `bpkp` `audit` `laporan` `5c` `iia` `peraturan-bpkp-4-2026` `docx` |
 | [tata-naskah-dinas-bpkp](skills/tata-naskah-dinas-bpkp/) | Compose, edit, and validate BPKP official naskah dinas (surat dinas, nota dinas, surat tugas, etc.) per Peraturan BPKP No. 4/2026; includes Python helpers for kop surat, nota dinas, surat tugas, lembar pengesahan, heading styles, and TTE | `bpkp` `tata-naskah-dinas` `naskah-dinas` `peraturan-bpkp-4-2026` `docx` |
 | [mpp-bpkp](skills/mpp-bpkp/) | Generate full BPKP audit planning packages (MPP / Manajemen Penugasan Pengawasan) and Surat Tugas preparation per Peraturan BPKP No. 2/2023 and No. 4/2026; fills 11–12 official DOCX templates, automates Word PDF rendering and merged preview, and includes a streamlined Excel master for flexible team assignment (up to 20 members) without private data | `bpkp` `mpp` `surat-tugas` `audit-planning` `peraturan-bpkp-2-2023` `peraturan-bpkp-4-2026` `docx` |
+| [grimis-payungan](skills/grimis-payungan/) | Run the enterprise risk-management cycle (ISO 31000) on an Obsidian vault of Markdown notes — context, risk matrix & appetite, bowtie drafts, four-value evaluation (inherent/residual/expected/actual), evidence-based controls, KRI traffic lights, incident register, Monte Carlo suggestion, ISO 31000 report, and annual close; Python engine enforces the rules, agent drafts, person decides; user-facing output in Indonesian | `risk-management` `iso-31000` `obsidian` `bowtie` `kri` `indonesian` |
 | [pdf-comprehension](skills/pdf-comprehension/) | Deep PDF analysis: extracts pages as images, reads them visually, produces structured markdown summaries with visual highlights | `pdf` `analysis` `document` |
 | [study-guide-writing](skills/study-guide-writing/) | Manning/No Starch Press-style study guides from source materials — LaTeX to PDF + EPUB, with note/tip/warning boxes and war stories | `latex` `pdf` `epub` `education` |
 | [tsundere-code-style](skills/tsundere-code-style/) | Write code as if authored by a tsundere programmer — playful sentence-like names, booleans, functions, comments, and error messages that stay functional and understandable | `code-style` `fun` `naming` `humor` |
@@ -110,6 +111,12 @@ nongki-skills-hub/
     │   ├── examples/          # Synthetic test datasets (PIA & Evaluasi)
     │   ├── references/        # Format specs, TND alignment & risk/KM-6 guides
     │   └── scripts/           # generate_mpp.py, model.py, create_workbook.py, verify_workflow.py
+    ├── grimis-payungan/
+    │   ├── SKILL.md
+    │   ├── README.md
+    │   ├── examples/          # Two finished demo vaults (demo-vault, demo-diskompen)
+    │   ├── references/        # vault-model, risk-cycle, drafting-rules, matrix, bowtie, close
+    │   └── scripts/           # grimis.py engine + gv_* modules, selftest.py (stdlib only)
     ├── pdf-comprehension/
     │   └── SKILL.md
     ├── study-guide-writing/
