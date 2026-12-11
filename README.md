@@ -10,6 +10,7 @@ This repo is the **source of truth** for the skills installed via `~/.claude/ski
 |---|---|---|
 | [changes-committing](skills/changes-committing/) | Secure git commits: credential scanning, file filtering, conventional commit messages, no secrets ever land in history | `git` `security` `conventional-commits` |
 | [eyd-indonesia](skills/eyd-indonesia/) | Indonesian proofreading & editing according to official EYD V (spelling, capitalization, punctuation, loanwords) | `indonesian` `eyd` `proofreading` |
+| [fast-quality-gate](skills/fast-quality-gate/) | Seven-stage pre-commit gate: typecheck, lint, unit + E2E tests, security/SAST, API & client error presentation, YAGNI minimalism, git hygiene — each rule paired with the failure mode it prevents | `quality` `testing` `security` `e2e` `pre-commit` |
 | [humanizer-indonesia](skills/humanizer-indonesia/) | Rewrite Indonesian text to sound natural, human, and contextually appropriate without changing original meaning | `indonesian` `humanizer` `naturalize` |
 | [laporan-pengawasan-bpkp](skills/laporan-pengawasan-bpkp/) | Draft, edit, and review BPKP internal audit reports (LHP/LHE/LHR) following Peraturan BPKP No. 4/2026 and IIA Global Standards; includes Python engine for automated Word (.docx) generation with multilevel numbering cascade (`A. → 1. → a. → 1)`), native Heading styles (Arial 12pt bold), 3/2/2/2.5 cm margins (left/right/top/bottom, Perban 4/2026 minimums), hanging indents, and 1.15 line pitch | `bpkp` `audit` `laporan` `5c` `iia` `peraturan-bpkp-4-2026` `docx` |
 | [tata-naskah-dinas-bpkp](skills/tata-naskah-dinas-bpkp/) | Compose, edit, and validate BPKP official naskah dinas (surat dinas, nota dinas, surat tugas, etc.) per Peraturan BPKP No. 4/2026; includes Python helpers for kop surat, nota dinas, surat tugas, lembar pengesahan, heading styles, and TTE | `bpkp` `tata-naskah-dinas` `naskah-dinas` `peraturan-bpkp-4-2026` `docx` |
@@ -85,6 +86,8 @@ nongki-skills-hub/
     │   ├── SKILL.md
     │   ├── agents/
     │   └── references/
+    ├── fast-quality-gate/
+    │   └── SKILL.md
     ├── humanizer-indonesia/
     │   ├── SKILL.md
     │   ├── agents/
