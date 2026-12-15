@@ -80,7 +80,7 @@ Kondisi di tingkat wilayah pengawasan diuraikan sebagai berikut:
 3) [Nama Entitas/Kabupaten B]: [Uraian fakta kondisi riil, data kuantitatif, target vs realisasi, temuan lapangan].
 
 [Kriteria]
-Hal ini tidak sesuai dengan [jenis peraturan] Nomor [X] Tahun [XXXX] [pasal/ayat/angka/huruf] yang menyatakan bahwa [bunyi yang terverifikasi].
+Hal ini tidak sesuai dengan [jenis peraturan] Nomor [nomor] Tahun [tahun] tentang [judul resmi], [pasal/ayat/huruf/angka], yang berbunyi "[bunyi ketentuan dari naskah resmi]"
 
 [Penyebab]
 Hal ini disebabkan oleh [penyebab hakiki yang didukung bukti].
@@ -89,7 +89,7 @@ Hal ini disebabkan oleh [penyebab hakiki yang didukung bukti].
 Akibatnya, [dampak nyata atau risiko yang dinyatakan sebagai potensi].
 
 [Rekomendasi]
-[Rumuskan tindakan yang mengatasi sebab. Tempatkan pada temuan atau bagian rekomendasi bersama sesuai struktur laporan.]
+[Pilih satu tindakan utama yang menangani sebab terbukti atau mengurangi dampak yang didukung bukti. Sebutkan pelaksana berwenang dan hasil yang dapat diperiksa.]
 ```
 
 ### Pola Naratif Per Topik Utama (Agregat)
@@ -113,10 +113,20 @@ Atas hasil evaluasi yang telah disampaikan, pihak [Pemerintah Daerah / OPD terka
 ### Kunci Penulisan 5C dalam Konteks BPKP
 
 - **Kondisi**. Mulai paragraf dengan temuan pokok. Jelaskan pelaku, kegiatan, kesenjangan, ukuran, dan contoh yang menerangkan maknanya. Nyatakan hasil telaah, konfirmasi, observasi, atau pemadanan langsung dalam bahasa pengawasan. Simpan pemetaan sel dan dokumen sebagai jejak kerja.
-- **Kriteria**. Pilih satu ketentuan paling relevan dengan kondisi. Untuk penyimpangan yang didukung bukti, mulai dengan `Hal ini tidak sesuai dengan`, diikuti jenis, nomor dan tahun peraturan, letak ketentuan, dan bunyinya. Hilangkan judul jika identitas peraturan sudah jelas. Cantumkan judul pedoman atau petunjuk teknis. Jika temuan campuran memang memerlukan beberapa ketentuan, sajikan sebagai daftar di bawah `Hal ini tidak sesuai dengan:`. Verifikasi naskah resmi dan jangan menisbahkan indikator evaluasi kepada peraturan yang tidak mengaturnya.
+- **Kriteria**. Untuk penyimpangan yang terbukti, tulis satu paragraf yang dimulai dengan `Hal ini tidak sesuai dengan`, diikuti identitas lengkap peraturan (jenis, nomor, tahun, dan judul resmi), letak ketentuan (pasal, ayat, huruf, atau angka sesuai naskah), lalu bunyi ketentuan dalam tanda petik dua lurus (`"`). Pilih satu ketentuan yang paling langsung menjawab kondisi. Gunakan [alur pencarian dan verifikasi kriteria](references/kertas-kerja-ke-laporan.md#kriteria-penyebab-dan-tindak-lanjut). Jika pembanding berasal dari rancangan evaluasi, nyatakan sebagai tolok ukur evaluasi.
 - **Penyebab**. Telusuri dengan 5 Why. Uji tiap jawaban terhadap dokumen atau konfirmasi, lalu berhenti pada sebab terdalam yang dapat ditopang bukti. Awali dengan `Hal ini disebabkan oleh`. Simpan pertanyaan terbuka dalam catatan verifikasi jika perlu.
 - **Akibat**. Hubungkan kesenjangan dengan dampak yang teramati atau risiko yang dapat dijelaskan. Pertahankan tingkat kepastian bukti.
-- **Rekomendasi**. Utamakan satu tindakan substantif per penyebab hakiki. Sebutkan penerima, perangkat daerah yang berwenang, hasil kerja yang perlu diwujudkan, dan mitra koordinasi yang diperlukan. Tempatkan tindakan sesuai template atau arahan terakhir. Jika rekomendasi dipusatkan di bagian akhir, jaga tautan setiap tindakan dengan penyebab dan hapus salinan di bawah temuan. Lihat [Panduan Rekomendasi Berjenjang](references/rekomendasi-berjenjang.md).
+- **Rekomendasi**. Pilih satu tindakan utama untuk setiap rangkaian sebab dan dampak. Utamakan perbaikan sebab jika layak dan cukup cepat untuk mencegah dampak material. Utamakan pengurangan dampak jika penundaan dapat memperbesar dampak material atau perbaikan sebab belum layak dilakukan, selama tindakan dapat mengurangi dampak secara nyata. Sebutkan penerima, pelaksana berwenang, hasil kerja yang dapat diperiksa, dan mitra yang diperlukan. Tempatkan rekomendasi sesuai template atau arahan terakhir. Jika dipusatkan di bagian akhir, padankan setiap tindakan dengan temuan dan sasarannya, lalu hapus salinan di bawah temuan. Lihat [Panduan Rekomendasi Berjenjang](references/rekomendasi-berjenjang.md#memilih-tindakan-utama).
+
+### Uji kelayakan rekomendasi
+
+Sebelum mencantumkan rekomendasi dalam laporan, jawablah tiga pertanyaan dari bukti dan konfirmasi yang tersedia.
+
+1. **Sasaran dan hasil kerja.** Apakah tindakan menangani sebab yang terbukti atau mengurangi dampak yang didukung bukti? Bandingkan manfaat, urgensi, waktu hingga tindakan efektif, dan beban pelaksanaan. Jika dua tindakan memberi manfaat yang sebanding, pilih yang lebih ringan bagi auditi. Sebutkan objek dan hasil kerja yang dapat diperiksa.
+2. **Pelaksana dan kewenangan.** Siapa yang berwenang memulai, melaksanakan, dan menyetujui tindakan? Jika keputusan akhir ada pada pihak lain, arahkan rekomendasi pada langkah dan hasil yang dapat diselesaikan penerima dalam kewenangannya.
+3. **Sumber daya dan waktu.** Apakah data, personel, anggaran, atau persetujuan yang diperlukan tersedia atau dapat diperoleh melalui jalur yang berlaku? Jika tindakan bergantung pada tahapan tertentu, cek kalender dan tentukan tahap yang masih terbuka. Tetapkan tenggat berdasarkan jadwal yang berlaku atau kesepakatan rencana aksi.
+
+Jika informasi penentu belum tersedia, telusuri bukti yang masih dapat diperoleh. Rumuskan tindakan yang sudah terbukti layak. Simpan butir yang masih memerlukan konfirmasi beserta bukti yang dibutuhkan dalam bahan reviu. Untuk tindakan yang memerlukan pendanaan atau kajian, ikuti [uji kelayakan tindakan dalam Panduan Rekomendasi Berjenjang](references/rekomendasi-berjenjang.md#uji-kelayakan-tindakan).
 
 ## 4. Distribusi dan Kerahasiaan
 
@@ -383,7 +393,7 @@ Tanyakan kepada pengguna jika belum jelas:
 
 ### Langkah 2: Kumpulkan Data
 - Baca sumber yang tersedia: surat tugas yang berlaku, template, spreadsheet tervalidasi, ikhtisar, dan dokumen pendukung. Padankan judul laporan, objek, lokus, periode, nomor, dan tanggal dasar penugasan dengan surat tugas yang benar.
-- Lacak setiap kesimpulan utama ke hasil pengujian atau konfirmasi. Untuk kriteria, gunakan alat pencarian regulasi yang ditentukan pengguna dan buka ketentuan pada naskah resminya.
+- Lacak setiap kesimpulan utama ke hasil pengujian atau konfirmasi. Verifikasi kriteria langsung pada naskah resmi yang tersedia. Jika perlu mencari norma, gunakan `audit-legal-crawler` sebagai jalur bawaan saat tersedia, atau alat yang ditetapkan pengguna. Jika crawler tidak tersedia, gagal, atau hasilnya tidak cocok, cari langsung pada JDIH instansi penerbit, JDIH BPK, atau Peraturan.go.id. Lihat [alur pencarian dan verifikasi kriteria](references/kertas-kerja-ke-laporan.md#kriteria-penyebab-dan-tindak-lanjut).
 
 ### Langkah 3: Susun Draf
 - Jika ada template: ikuti template. Isi placeholder dengan data yang diperoleh.
@@ -391,15 +401,16 @@ Tanyakan kepada pengguna jika belum jelas:
 - Susun 5C sesuai jenis temuan dan tempatkan rekomendasi mengikuti bagian yang ditentukan pengguna (Bagian 3).
 - Terapkan ketentuan tata naskah dinas laporan (Bagian 11): bentuk surat/bab, penomoran LHP/LPP, cover, dan penanda tangan sesuai wewenang.
 - Pastikan simpulan konsisten dengan uraian temuan.
-- Pastikan rekomendasi konsisten dengan uraian temuan.
+- Uji kelayakan setiap rekomendasi dengan Bagian 3 dan dokumentasikan dasar pemilihan tindakannya dalam kertas kerja.
 
 ### Langkah 4: Validasi Kelengkapan
 Periksa bahwa laporan memuat (sesuaikan dengan jenis laporan):
 - [ ] Klausul distribusi terbatas
 - [ ] Conformance statement (pernyataan pemenuhan norma)
 - [ ] Kelima atribut temuan yang diperlukan: kondisi, kriteria, penyebab, akibat, dan rekomendasi pada bagian yang ditentukan
-- [ ] Penyebab dan akibat didukung bukti; rekomendasi mengatasi penyebab dan berada dalam kewenangan penerimanya
-- [ ] Kriteria terverifikasi, berurutan dari identitas regulasi ke letak dan bunyi ketentuan
+- [ ] Penyebab dan akibat didukung bukti
+- [ ] Setiap rangkaian sebab dan dampak menghasilkan satu tindakan utama yang layak, sebanding dengan risiko dan beban bagi auditi, serta memiliki pelaksana berwenang dan hasil yang dapat diperiksa
+- [ ] Kriteria ketidaksesuaian ditulis dalam satu paragraf, berurutan dari identitas lengkap peraturan ke letak ketentuan dan kutipan persis dalam tanda petik dua lurus, serta terverifikasi pada naskah resmi
 - [ ] Tabel terisi dari sumber yang sah, dengan judul dan ukuran yang tepat
 - [ ] Singkatan dieja lengkap pada kemunculan pertama
 - [ ] Konsistensi antara simpulan dan uraian temuan
@@ -903,6 +914,8 @@ from bpkp_docx_engine import create_document
 
 ### 13.5 Contoh Penggunaan Lengkap
 
+Contoh berikut memakai data ilustratif. Penanggung jawab pemutakhiran peta dan anggaran verifikasi tersedia. Hambatan yang diuji berupa daftar bidang yang belum dipadankan dan jadwal verifikasi yang belum disusun.
+
 ```python
 import sys
 sys.path.insert(0, r"<skills-dir>/laporan-pengawasan-bpkp/scripts")
@@ -916,16 +929,13 @@ doc = create_document()
 build_bab_i_template(
     doc,
     simpulan_list=[
-        ("Tata Kelola Lahan Belum Efektif",
-         "LP2B belum ditetapkan dengan dasar hukum definitif."),
-        ("Program Benih Belum Mandiri",
-         "Produksi benih bersertifikat tidak memenuhi kebutuhan."),
+        ("Data Peta Calon LP2B Belum Lengkap",
+         "Peta calon LP2B belum mencakup bidang yang tercantum dalam daftar usulan kabupaten."),
     ],
     rekomendasi_list=[
         ("Tata Kelola Lahan",
-         ["Menetapkan Perda LP2B.", "Memutakhirkan data LBS."]),
-        ("Program Benih",
-         ["Mengaktifkan kembali BBU.", "Menyelenggarakan pelatihan penangkar benih."]),
+         ["Kepala Dinas Tanaman Pangan dan Ketahanan Pangan menyusun daftar bidang yang belum "
+          "dipadankan dan menyelesaikan verifikasi bidang tersebut sebelum rapat validasi peta calon LP2B."]),
     ],
 )
 
@@ -935,7 +945,7 @@ build_bab_ii_template(
     latar_belakang="Ketahanan pangan merupakan prioritas nasional...",
     tujuan=["Mengevaluasi tata kelola ketahanan pangan."],
     ruang_lingkup=["Pemerintah Provinsi [Nama Provinsi]."],
-    dasar_hukum=["UU Nomor 39 Tahun 2008.", "Perpres Nomor 2 Tahun 2026."],
+    dasar_hukum=["[Dasar hukum penugasan]."],
     kelembagaan="Dinas Tanaman Pangan dan Ketahanan Pangan.",
 )
 
@@ -943,18 +953,25 @@ build_bab_ii_template(
 build_bab_iii_temuan(doc, temuan_list=[
     {
         "judul": "Tata Kelola Lahan Pertanian",
-        "kondisi": "LP2B belum ditetapkan...",
-        "kriteria": "(.) Peraturan Menteri Pertanian tentang LP2B.",
-        "sebab": "Ketiadaan komitmen Pemda...",
-        "akibat": "Lahan pertanian berpindah fungsi...",
-        "rekomendasi": ["Menetapkan Perda LP2B.", "Memutakhirkan data LBS."],
+        "kondisi": "Peta calon LP2B belum mencakup bidang yang tercantum dalam daftar usulan kabupaten.",
+        "kriteria": (
+            'Hal ini tidak sesuai dengan Prosedur Internal Nomor 1 Tahun 2026 tentang '
+            'Verifikasi Peta Calon LP2B, angka 4, yang berbunyi '
+            '"Dinas memverifikasi bidang usulan kabupaten sebelum rapat validasi peta."'
+        ),
+        "sebab": "Dinas belum menyusun daftar bidang yang belum dipadankan dan jadwal verifikasinya.",
+        "akibat": "Bidang tersebut belum dapat dibahas dalam rapat validasi peta.",
+        "rekomendasi": [
+            "Kepala Dinas Tanaman Pangan dan Ketahanan Pangan menyusun daftar bidang yang belum "
+            "dipadankan dan menyelesaikan verifikasi bidang tersebut sebelum rapat validasi peta calon LP2B."
+        ],
     },
 ])
 
 # Tanda tangan
 add_p(doc, "")
 add_signature_block(doc, date_text="[Kota], 31 Agustus 2026",
-                    title="Kepala Perwakilan,", name="Kriso Wandi Siahaan")
+                    title="Kepala Perwakilan,", name="[Nama Penanda Tangan]")
 
 doc.save("LHP.docx")
 ```
@@ -986,7 +1003,7 @@ Dokumentasi pengawasan lapangan resmi untuk mengomunikasikan simpulan evaluasi d
 4. **Uraian Rinci Temuan (Metode 5C Multi-Lokus)**:
    - Terapkan struktur baku: **Kondisi** (perbandingan Provinsi vs Kabupaten), **Kriteria** (rujukan regulasi definitif), **Sebab** (akar masalah sistemik), **Akibat** (dampak operasional/finansial), dan **Rekomendasi Berjenjang**.
 5. **Rekomendasi Berjenjang (Strategic vs Operational)**:
-   - **Level Pimpinan Daerah (Gubernur / Sekda / Bupati)**: Bersifat kebijakan strategis, pengalokasian anggaran APBD, penetapan Keputusan Kepala Daerah (Perda/Pergub/Perbup/SK), dan instruksi koordinasi lintas OPD.
+   - **Level Pimpinan Daerah (Gubernur / Sekda / Bupati)**. Rumuskan keputusan atau instruksi lintas perangkat daerah sesuai kewenangan masing-masing. Untuk tindakan yang memerlukan keputusan anggaran atau regulasi, pilih langkah dan hasil kerja yang dapat diselesaikan penerima melalui tahapan yang berlaku. Gunakan uji kelayakan pada Bagian 3.
    - **Level Kepala OPD / Teknis (Dinas Pertanian, Dinas Pendidikan, dsb.)**: Bersifat teknis operasional, penerbitan SOP petunjuk teknis pelaksanaan, validasi data penerima bantuan, pengawasan distribusi fisik barang, dan pemutakhiran berkala.
 6. **Tanggapan Mitra & Rencana Aksi (Action Plan)**:
    - Memuat komitmen tindak lanjut dari OPD terkait, pejabat penanggung jawab (*Person in Charge* / PIC), dan target batas waktu penyelesaian (*deadline* bulan/tahun).

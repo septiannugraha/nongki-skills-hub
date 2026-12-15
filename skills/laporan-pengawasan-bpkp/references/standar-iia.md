@@ -46,8 +46,8 @@ Setiap temuan audit diurai ke dalam 5 elemen:
    - Pertanyaan pemandu: "Apa risiko atau dampak buruk jika kondisi ini dibiarkan?"
 
 5. **Corrective Action / Recommendation (Tindakan Korektif)**
-   - Solusi taktis dan strategis untuk menyelesaikan akar masalah secara permanen.
-   - Pertanyaan pemandu: "Bagaimana cara memperbaiki kondisi ini dan mencegahnya terulang?"
+   - Pertimbangkan tindakan yang memperbaiki kondisi, menangani akar masalah, atau mengurangi risiko. Uji kelayakan dan kewajaran manfaat, biaya, dan risiko yang tersisa bersama manajemen. [Global Internal Audit Standards, Standard 14.4](https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9.pdf#page=109)
+   - Di skill ini, pilih satu tindakan utama untuk rangkaian sebab dan dampak yang sama. Ikuti [panduan pemilihan tindakan](rekomendasi-berjenjang.md#memilih-tindakan-utama).
 
 ## Pemetaan Standard IIA ke Format Laporan BPKP
 

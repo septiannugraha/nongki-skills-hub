@@ -86,10 +86,10 @@ Disampaikan dengan kop surat resmi BPKP dan klausul distribusi terbatas kepada a
 ### F. BAB III: Hasil Pengawasan (Kerangka Temuan 5C)
 Setiap temuan diuraikan secara runut:
 1. **Kondisi**. Nyatakan hasil pengujian secara langsung dan cantumkan bukti yang diperlukan.
-2. **Kriteria**. Untuk penyimpangan yang terbukti, awali dengan `Hal ini tidak sesuai dengan`, diikuti identitas, letak, dan bunyi ketentuan.
+2. **Kriteria**. Untuk penyimpangan yang terbukti, tulis satu paragraf yang diawali `Hal ini tidak sesuai dengan`. Lanjutkan dengan jenis, nomor, tahun, dan judul resmi peraturan, lalu pasal/ayat/huruf/angka, dan bunyi ketentuan dalam tanda petik dua lurus (`"`).
 3. **Penyebab**. Rumuskan sebab yang terbukti dengan pembuka `Hal ini disebabkan oleh`.
 4. **Akibat**. Awali dengan `Akibatnya,` lalu jelaskan dampak nyata atau risiko yang didukung.
-5. **Rekomendasi**. Sebutkan penerima, pelaksana, dan tindakan yang mengatasi penyebab. Ikuti posisi yang diatur dalam template atau arahan pengguna.
+5. **Rekomendasi**. Sebutkan penerima, pelaksana berwenang, dan hasil kerja dari satu tindakan utama untuk memperbaiki penyebab atau mengurangi dampak. Gunakan [panduan pemilihan tindakan](rekomendasi-berjenjang.md#memilih-tindakan-utama) sebelum menempatkan rekomendasi sesuai template atau arahan pengguna.
 
 ---
 

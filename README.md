@@ -22,6 +22,11 @@ This repo is the **source of truth** for the skills installed via `~/.claude/ski
 | [image-generation](skills/image-generation/) | Generate images via any OpenAI-compatible Images API (OpenRouter, OmniRoute, LiteLLM, …) — env-configured endpoint/key/model, with hand-authored SVG fallback | `image-generation` `openai-compatible` `api` |
 | [vault-notetaking](skills/vault-notetaking/) | Capture durable learnings into an Obsidian second brain (PARA-style), configurable via `VAULT_DIR` | `obsidian` `second-brain` `knowledge-management` |
 
+### BPKP audit report findings
+
+- Write each finding's criterion as one paragraph. Cite the regulation's official title, number and year, then the exact provision and its wording in straight double quotation marks. The skill can use an existing `audit-legal-crawler` installation or retrieve the official text directly through JDIH. [Criteria workflow](skills/laporan-pengawasan-bpkp/references/kertas-kerja-ke-laporan.md#kriteria-penyebab-dan-tindak-lanjut)
+- Choose one feasible action for a given cause-and-impact chain. Weigh the time to address the cause against the urgency of reducing the impact, and check authority, resources, and the burden on the audited entity. [Recommendation guide](skills/laporan-pengawasan-bpkp/references/rekomendasi-berjenjang.md#memilih-tindakan-utama)
+
 Some skills need a little environment configuration:
 
 ```bash
