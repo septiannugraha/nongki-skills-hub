@@ -1,6 +1,6 @@
 ---
 name: eyd-indonesia
-description: "Pedoman resmi EYD V untuk penyuntingan teks bahasa Indonesia: huruf kapital, miring, tebal, tanda baca (koma Oxford, tanpa em dash), kata serapan, angka, dan konjungsi."
+description: "Sunting ejaan dan tanda baca bahasa Indonesia berdasarkan EYD V. Gunakan untuk memeriksa huruf, penulisan kata, angka, unsur serapan, konjungsi, serta penggunaan koma menurut konstruksi dan makna."
 metadata:
   tags: [indonesian, eyd, eyd-v, proofreading, grammar, ejaan]
 ---
@@ -12,7 +12,8 @@ Skill ini menggunakan **Pendekatan Hibrida**: menggabungkan ringkasan kaidah kri
 ## 1. Pendekatan Hibrida & Rujukan
 
 * **Rujukan Cepat Internal**: Sebelum menyunting atau melakukan pemanggilan web, baca [Ringkasan Kaidah Kritis](references/ringkasan-kaidah.md) untuk memeriksa aturan rawan salah yang paling sering ditemukan.
-* **Kaidah Konjungsi "Dan" vs "Serta"**: Pelajari rujukan detail di [Panduan Penggunaan Kata "Dan" dan "Serta"](references/konjungsi-dan-serta.md) untuk memastikan ketepatan semantis, penempatan tanda koma (2 unsur vs >2 unsur/Oxford comma), perincian bertingkat, serta eliminasi pleonasme "dan serta".
+* Untuk memilih kata hubung atau memeriksa letak, pasangan, bentuk baku, dan komanya, baca [Penggunaan Kata Hubung Baku](references/konjungsi-baku.md). Panduan ini mencakup konjungsi koordinatif, korelatif, subordinatif, dan antarkalimat.
+* Baca [Tanda Koma Menurut Fungsi](references/tanda-koma.md) untuk menentukan kapan koma diperlukan dan kapan koma dapat dipakai untuk menghindari salah baca. Untuk perincian bertingkat, lihat [Konjungsi dalam Perincian](references/konjungsi-dan-serta.md).
 * **Verifikasi Online Presisi**: Jika aturan diragukan, memerlukan contoh spesifik, atau terdapat kata serapan asing yang berpotensi diperdebatkan, gunakan `webfetch` langsung ke URL spesifik dari [Peta Indeks Sumber Resmi](references/sumber-resmi.md).
 
 ## 2. Alur Kerja Penyuntingan
@@ -23,18 +24,14 @@ Skill ini menggunakan **Pendekatan Hibrida**: menggabungkan ringkasan kaidah kri
 2. **Pemeriksaan Berurutan**:
    - **Penggunaan Huruf**: Huruf kapital, miring, dan tebal.
    - **Penulisan Kata**: Kata berimbuhan, kata depan (`di`/`ke`), bentuk terikat (`pasca-`, `sub-`, `maha-`), partikel (`pun`), singkatan/akronim, serta angka & bilangan.
-   - **Penggunaan Tanda Baca & Konjungsi Koordinatif**:
+   - **Penggunaan Tanda Baca dan Konjungsi**:
      - Titik, titik dua, tanda hubung, tanda pisah (`—`), elipsis, dan tanda petik.
-     - Konjungsi Pertentangan: koma sebelum *tetapi*, *melainkan*, *sedangkan*.
-     - Konjungsi Koordinatif (*Dan* vs *Serta*):
-       - **2 Unsur**: Tanpa tanda koma (*"A dan B"*; *"X serta Y"*).
-       - **> 2 Unsur**: Wajib tanda koma sebelum konjungsi terakhir / Oxford comma (*"A, B, dan C"*; *"X, Y, serta Z"*).
-       - **Distingsi Makna**: Gunakan *dan* untuk relasi kesetaraan murni berbobot sama; gunakan *serta* untuk relasi penyertaan/pendampingan (makna *beserta*, pelengkap, atau pengikut).
-       - **Perincian Bertingkat**: Gunakan *dan* pada perincian kelompok utama, dan *serta* pada kelompok tambahan/sub-rincian (*"A dan B, serta C"*).
-       - **Eliminasi Pleonasme**: Larang keras gandeng kata *"dan serta"*.
+     - Dalam naskah pengguna ini, ganti tanda pisah dengan tanda hubung pendek (`-`). Tulis tanpa spasi pada rentang (`33-42 relawan`) dan dengan satu spasi di kedua sisinya pada sisipan atau pemisah. Ikuti format wajib dokumen atau permintaan eksplisit untuk menerapkan EYD V secara ketat. Lihat [preferensi tanda hubung pendek](references/ringkasan-kaidah.md#preferensi-tanda-hubung-pendek-pengguna).
+     - Ikuti EYD V pada batas klausa, penghubung antarkalimat, perincian, sisipan, dan keterangan pembuka. Terapkan koma opsional pada keterangan pembuka sesuai butir 14 EYD V. Lihat [panduan tanda koma dan pemetaan butir EYD V](references/tanda-koma.md).
+     - Pilih konjungsi sesuai hubungan makna. Dalam perincian, tentukan kelompok unsur lebih dahulu, lalu pilih *dan* atau *serta*. Jika keduanya menjalankan fungsi yang sama dalam gandengan *dan serta*, pilih satu.
    - **Unsur Serapan**: Penyesuaian akhiran asing dan konsonan ganda menjadi tunggal.
 3. **Penerapan Koreksi Minimal**:
-   - Pertahankan struktur kalimat asli dan gaya penulis selama tidak melanggar kaidah EYD V.
+   - Pertahankan struktur kalimat asli dan gaya penulis sejauh sesuai dengan kaidah EYD V dan preferensi editorial yang berlaku.
 4. **Penyajian Hasil**:
    - Sajikan teks bersih secara langsung.
    - Jika pengguna meminta audit atau penjelasan, berikan tabel perbandingan sebelum–sesudah beserta rujukan kaidah atau URL resminya.

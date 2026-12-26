@@ -53,36 +53,13 @@ Daftar ringkas kaidah paling sering digunakan dan rawan kesalahan untuk rujukan 
 
 ## 3. Penggunaan Tanda Baca
 
-* **Tanda Koma (`,`)**:
-  * Digunakan sebelum kata hubung pertentangan/konjungsi intrakalimat (*..., tetapi...*, *..., melainkan...*, *..., sedangkan...*).
-  * Digunakan dalam rincian 3 unsur atau lebih sebelum kata 'dan', 'serta', atau 'atau' (*Oxford comma* versi EYD: *A, B, dan C*; *X, Y, serta Z*).
-  * Digunakan di belakang kata transisi antarkalimat (*Oleh karena itu, ...*, *Namun, ...*, *Selain itu, ...*). Untuk pengenalan contoh di awal kalimat, tulis *Misalnya, kerangka acuan mencantumkan tiga lokasi.* Jika contoh menyatu dengan gagasan, susun kalimat langsung. Koma pengapit berlaku untuk keterangan tambahan atau aposisi sesuai fungsinya. Hindari menyisipkan *misalnya* di antara subjek dan predikat jika contoh dapat disajikan lebih jelas. [EYD V, Tanda Koma](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/)
-  * Anak kalimat yang mendahului induk kalimat menggunakan koma (*Jika hujan, saya tidak datang*). Jika induk kalimat mendahului anak kalimat, TIDAK menggunakan koma (*Saya tidak datang jika hujan*).
+* **Tanda Koma**:
+  * Kenali fungsinya pada batas perincian, klausa, penghubung antarkalimat, sisipan, keterangan pembuka, atau format khusus. Lihat [panduan tanda koma](tanda-koma.md).
+  * Gunakan koma setelah anak kalimat yang mendahului induk kalimat dan setelah penghubung antarkalimat. Keterangan pembuka yang dapat menimbulkan salah baca boleh diikuti koma. Keterangan pembuka yang jelas dapat langsung dirangkaikan.
+  * Pisahkan unsur perincian datar dengan koma. Hubungkan dua unsur sederhana secara langsung. Jika ada sisipan atau perincian bertingkat, tentukan batas setiap unsur sebelum menyunting.
 
-* **Kaidah Khusus Konjungsi Koordinatif "Dan" vs "Serta"**:
-  * **Kata Hubung "Dan"**:
-    * **Fungsi**: Menghubungkan unsur-unsur yang setara secara umum (kata dengan kata, frasa dengan frasa, klausa dengan klausa).
-    * **Karakteristik**: Hubungan penambahan murni (*pure addition*), bobot kepentingan antarunsur setara/seimbang.
-    * **Contoh**: *"Ayah membeli meja dan kursi."* (2 unsur, tanpa koma); *"Siswa wajib membawa buku, pensil, dan penggaris."* (>2 unsur, wajib koma sebelum *dan*).
-  * **Kata Hubung "Serta"**:
-    * **Fungsi**: Menghubungkan unsur utama dengan unsur tambahan yang sifatnya menyertai atau mendampingi unsur utama (bermakna *beserta*, *ikut*, atau *turut*).
-    * **Karakteristik**: Unsur setelah kata *serta* diposisikan sebagai pengikut, pelengkap, atau lampiran pendamping dari subjek/objek utama.
-    * **Contoh**: *"Gubernur serta jajarannya meninjau lokasi bencana."* (Jajaran mendampingi Gubernur); *"Dokumen tersebut mencakup biodata, ijazah, serta surat pernyataan."* (>2 unsur, surat pernyataan sebagai pelengkap berkas utama).
-  * **Aturan Tanda Koma (,) Berdasarkan Jumlah Unsur**:
-    * **2 Unsur**: **TIDAK** menggunakan tanda koma sebelum konjungsi.
-      * *Benar*: *"Kakak dan adik pergi ke sekolah."* | *"Bupati serta wakilnya hadir tepat waktu."*
-      * *Salah*: *"Kakak, dan adik..."* | *"Bupati, serta wakilnya..."*
-    * **> 2 Unsur**: **WAJIB** menggunakan tanda koma sebelum konjungsi terakhir (*Oxford comma* versi EYD).
-      * *Benar*: *"Toko itu menjual baju, celana, serta sepatu."* | *"Mereka menanam padi, jagung, dan kedelai."*
-      * *Salah*: *"...baju, celana serta sepatu."* | *"...jagung dan kedelai."*
-  * **Penggabungan "Dan" + "Serta" dalam Kalimat Bertingkat (Hierarkis)**:
-    * Jika dalam satu kalimat terdapat perincian bertingkat (perincian di dalam perincian), gunakan **"dan"** untuk perincian tingkat pertama (kelompok utama yang setara) dan gunakan **"serta"** untuk perincian tingkat kedua (kelompok tambahan/pendamping).
-    * *Contoh*: *"Fakultas tersebut terdiri atas Departemen Matematika dan Departemen Fisika, serta Program Studi Astronomi."* (Matematika & Fisika adalah departemen utama yang setara, sedangkan Astronomi adalah program studi khusus/tambahan).
-  * **Larangan Redundansi / Pleonasme ("Dan Serta")**:
-    * **DILARANG KERAS** menggabungkan *"dan serta"* secara berdampingan tanpa jeda struktur yang jelas (*"...membeli buku dan serta pensil"* adalah **SALAH MUTLAK**; pilih salah satu: *"buku dan pensil"* atau sesuaikan maknanya).
-  * **Analisis Konteks Pendampingan**:
-    * Gunakan *"serta"* jika kalimat menekankan hubungan penyertaan tokoh utama dan pengikutnya, atau unsur pokok dan lampiran/kelengkapan tambahannya.
-
+* **Konjungsi dan perincian bertingkat**:
+  * Pilih konjungsi sesuai fungsi. Untuk penambahan, penyertaan, dan pengelompokan unsur, lihat [panduan konjungsi dalam perincian](konjungsi-dan-serta.md).
 
 * **Tanda Titik Dua (`:`)**:
   * Digunakan di akhir pernyataan lengkap yang diikuti perincian atau penjelasan. Jika pengantar berakhir dengan *berikut*, tulis *sebagai berikut:* sebelum daftar, tabel, atau uraian yang diperkenalkan. Jika kata *berikut* masih menjadi unsur kalimat, misalnya *Tabel berikut memuat hasil evaluasi*, lanjutkan kalimat sesuai sintaksisnya.
@@ -102,7 +79,25 @@ Daftar ringkas kaidah paling sering digunakan dan rawan kesalahan untuk rujukan 
 * **Tanda Petik (`"..."`)**:
   * Mengapit petikan langsung. Tanda titik atau koma penutup diletakkan di **dalam** tanda petik (*"Saya setuju," kata Budi.*).
 
+### Preferensi tanda hubung pendek pengguna
+
+Dalam naskah pengguna ini, ganti em dash (`—`) dan en dash (`–`) yang berfungsi sebagai tanda pisah dengan tanda hubung pendek ASCII (`-`, U+002D).
+
+- Tulis rentang yang dinyatakan dengan simbol tanpa spasi, termasuk di tabel. Contohnya `33-42 relawan`, `50-75 kg`, `Rp8.000-Rp10.000`, dan `Senin-Jumat`. Pertahankan `sampai dengan` atau `s.d.` yang sudah sesuai dengan kalimat atau format dokumen.
+- Tulis satu spasi pada kedua sisi tanda hubung yang mengapit sisipan atau memisahkan bagian teks. Contohnya `Tim - setelah verifikasi - menyampaikan hasilnya` dan `Lampiran 1 - Data Penerima Manfaat`.
+- Pertahankan tanda minus, tanda hubung yang merangkai kata, nomor dokumen, kutipan langsung, judul sumber yang disalin persis, kode, dan URL.
+
+EYD V menggunakan tanda pisah (`—`) untuk sisipan dan rentang yang dinyatakan dengan simbol. Gunakan kaidah resmi itu jika pengguna meminta EYD V secara ketat atau format wajib dokumen mengikutinya. [EYD V, Tanda Pisah](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-pisah/)
+
 ---
+
+### Penghubung antarkalimat
+
+Awali penghubung dengan huruf kapital ketika memulai kalimat baru dan tulis koma sesudah ungkapannya. Pilih penghubung berdasarkan hubungan yang dinyatakan. Lihat [fungsi, bentuk, dan contoh pemakaian](konjungsi-baku.md#antarkalimat).
+
+Untuk laporan dan tesis pengguna ini, utamakan “Oleh karena itu, …” jika ungkapan itu menyatakan akibat dari kalimat sebelumnya. Misalnya, “Dokumen pendukung belum tersedia. Oleh karena itu, penilaian ditunda.” Dalam satu kalimat, *karena* memperkenalkan sebab dan *sehingga* memperkenalkan hasil. Misalnya, “Penilaian ditunda karena dokumen pendukung belum tersedia.”
+
+Rujukan: [EYD V, Tanda Koma butir 5](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/), [Tata Bahasa Baku Bahasa Indonesia, §8.2.2.3–8.2.2.4](https://repositori.kemendikdasmen.go.id/16351/), dan [KBBI, entri *karena*](https://kbbi.kemendikdasmen.go.id/entri/karena).
 
 ## 4. Penulisan Unsur Serapan
 
