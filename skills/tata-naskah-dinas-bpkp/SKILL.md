@@ -21,7 +21,7 @@ Skill ini membantu menyusun naskah dinas resmi di lingkungan BPKP sesuai **Perat
 
 Baca file referensi sesuai kebutuhan:
 - [Katalog Master Template](references/templates_registry.json) -- katalog 46 template naskah dinas resmi Word (.docx) beserta daftar placeholder.
-- [Profil Unit Kerja & Kop](assets/unit_profiles.json) -- konfigurasi identitas kop surat resmi perwakilan (Papua Tengah, Kalsel, Papua, Jatim, DKI, dll).
+- [Profil Unit Kerja dan Kop](assets/unit_profiles.json) memuat alamat dan kontak seluruh 36 kantor perwakilan serta profil unit pusat yang tersedia.
 - [Jenis Naskah Dinas](references/jenis-naskah-dinas.md) memuat taksonomi, sistematika, serta acuan klausul pembatasan distribusi dan kaki laporan.
 - [Penomoran dan Format](references/penomoran-dan-format.md) -- format nomor, kode jenis naskah, kop, kertas, spasi, margin.
 - [Matriks Penanda Tangan](references/matriks-penanda-tangan.md) -- wewenang penandatanganan per jenis naskah, pelimpahan wewenang (a.n., u.b., Plt., Plh.), TTE.
@@ -373,7 +373,8 @@ from bpkp_docx_engine import create_document
 
 | Fungsi | Kegunaan |
 |---|---|
-| `add_kop_surat(doc, unit_kerja, alamat, telepon, email, website, kode_pos)` | Kop surat BPKP (nama lembaga, unit kerja, alamat, garis pembatas). |
+| `add_kop_surat_table(doc, unit_key="kaltara")` | Kop tabel berlogo yang mengambil nama, alamat, dan kontak unit penerbit dari profil. |
+| `add_kop_surat(doc, unit_kerja, alamat, telepon, email, website, kode_pos)` | Kop teks dengan alamat dan kontak yang diisi langsung. |
 | `add_nota_dinas_header(doc, nomor, sifat, lampiran, hal, kepada, dari, tempat_tanggal)` | Header nota dinas (tabel 2 kolom: Nomor/Sifat/Lampiran/Hal + Kepada/Dari/Tanggal). |
 | `add_surat_tugas_header(doc, nomor, sifat, lampiran, hal)` | Header surat tugas (tabel 2 kolom: Nomor/Sifat/Lampiran/Hal). |
 | `add_lembar_pengesahan(doc, judul_laporan, tempat_tanggal, pejabat_list)` | Halaman lembar pengesahan (tabel Nama/Jabatan/Tanda Tangan + TTE). |
@@ -387,30 +388,24 @@ sys.path.insert(0, r"<skills-dir>/tata-naskah-dinas-bpkp/scripts")
 sys.path.insert(0, r"<skills-dir>/laporan-pengawasan-bpkp/scripts")
 
 from bpkp_docx_engine import create_document
-from naskah_dinas_helper import add_kop_surat, add_nota_dinas_header
+from generate_naskah import get_profile
+from naskah_dinas_helper import add_kop_surat_table, add_nota_dinas_header
 
 doc = create_document()
-
-# Kop surat
-add_kop_surat(
-    doc,
-    unit_kerja="Perwakilan BPKP Provinsi Papua Tengah",
-    alamat="Jl. Pemuda No. 1, Nabire",
-    telepon="(0986) 123456",
-    email="perwakilan.ptengah@bpkp.go.id",
-    kode_pos="98811",
-)
+unit_key = "kaltara"
+profil = get_profile(unit_key)
+add_kop_surat_table(doc, unit_key=unit_key)
 
 # Header nota dinas
 add_nota_dinas_header(
     doc,
-    nomor="ND-01/PW.T/01/2026",
+    nomor=f"PE.09.02/ND-.../{profil['kode_unit']}/2/2026",
     sifat="Biasa",
     lampiran="-",
     hal="Permohonan Data Pendukung",
     kepada="Kepala Dinas Tanaman Pangan",
     dari="Kepala Perwakilan BPKP",
-    tempat_tanggal="Nabire, 15 Januari 2026",
+    tempat_tanggal=f"{profil['kota']}, 15 Januari 2026",
 )
 
 doc.save("NotaDinas.docx")
@@ -485,14 +480,11 @@ Untuk menyematkan tanda tangan basah hasil scan ke dokumen naskah dinas (DOCX/XL
 Skill ini dilengkapi dengan **46 Master Template Microsoft Word (.docx)** resmi sesuai Peraturan BPKP Nomor 4 Tahun 2026 di direktori `assets/templates/` dan mesin generator tunggal `scripts/generate_naskah.py`.
 
 ### 9.1 Mekanisme Kop Surat Perwakilan Terpusat (`assets/unit_profiles.json`)
-Kop surat untuk unit perwakilan dan pusat dikonfigurasi secara modular. Profil mencakup nama instansi, alamat, nomor telepon/faks, email, website, kota kedudukan, serta kode unit naskah dinas:
-- **`papua_tengah`**: Perwakilan BPKP Provinsi Papua Tengah di Nabire (Kode Unit: `PW36`, sesuai konfigurasi profil yang tersedia)
-- **`kalsel`**: Perwakilan BPKP Provinsi Kalimantan Selatan di Banjarbaru (Kode Unit: `PW16`)
-- **`papua`**: Perwakilan BPKP Provinsi Papua di Jayapura (Kode Unit: `PW26`)
-- **`papua_barat`**: Perwakilan BPKP Provinsi Papua Barat di Manokwari (Kode Unit: `PW33`)
-- **`dki`, `jabar`, `jateng`, `jatim`, `sulsel`, `sumut`, `pusat_utama`**, dll.
+Pilih profil berdasarkan **unit penerbit naskah**. Gunakan profil itu untuk nama pada kop, alamat, kode pos, telepon, faksimile, surel, dan situs. Jika templat mengatur kop tanpa alamat, ikuti jenis kop pada templat. Untuk salinan kop yang ditentukan pengguna, pertahankan kop aslinya.
 
-Untuk menambah unit kerja baru, cukup tambahkan entri JSON pada `assets/unit_profiles.json`.
+Berkas [profil unit](assets/unit_profiles.json) mencakup 36 perwakilan. Alamat dan kontak diperiksa melalui [Kontak dan Lokasi BPKP](https://www.bpkp.go.id/id/kontakLokasi) pada 26 Desember 2026. Kode pos Banten dan Papua Barat Daya dicocokkan dengan kop surat masing-masing. [Kop Perwakilan BPKP Banten](https://www.bpkp.go.id/assets/laporanberkala/22/3161/202603110908Laporan%20Kinerja%20SP-35%20LKJ%20TW%20IV.pdf#page=1) dan [Kop Perwakilan BPKP Papua Barat Daya](https://prokopim.rajaampatkab.go.id/assets/file_upload/78d944f9-9ca8-42b8-b080-6b1881ebac69.pdf).
+
+Gunakan `--list-profiles` jika kunci unit belum diketahui. Generator menerima kunci profil, nama perwakilan, atau singkatan yang terdaftar. Jika profil belum tersedia, pastikan identitas melalui direktori resmi sebelum menambah entri. Isi kode unit untuk penomoran dari sumber penugasan atau ketentuan kode yang berlaku.
 
 ### 9.2 Cara Menjalankan Generator Naskah Dinas
 
@@ -508,16 +500,16 @@ Untuk laporan yang agenda atau tanggalnya belum ditetapkan, isi templat yang dib
    python scripts/generate_naskah.py --list-profiles
    ```
 
-3. **Menyusun Dokumen (Contoh: Surat Tugas Papua Tengah):**
+3. **Menyusun Surat Tugas untuk unit penerbit.** Ganti nilai `--unit` sesuai perwakilan.
    ```bash
-   python scripts/generate_naskah.py --jenis surat_tugas --unit papua_tengah --data payload.json --output Surat_Tugas_PT.docx
+   python scripts/generate_naskah.py --jenis surat_tugas --unit kaltara --data payload.json --output Surat_Tugas_Kaltara.docx
    ```
 
-4. **Menyusun Dokumen yang Sama untuk Perwakilan Lain (Contoh: Kalsel):**
+4. **Menentukan perwakilan dengan nama lengkap.**
    ```bash
-   python scripts/generate_naskah.py --jenis surat_tugas --unit kalsel --data payload.json --output Surat_Tugas_Kalsel.docx
+   python scripts/generate_naskah.py --jenis surat_tugas --unit "Kalimantan Selatan" --data payload.json --output Surat_Tugas_Kalsel.docx
    ```
-   *Profil menentukan kop, kode unit (misalnya PW16 vs PW36), dan kota penandatanganan. Cocokkan hasil generator dengan templat dan data unit yang digunakan.*
+   Periksa alamat dan kontak pada kop Word. Cocokkan juga kode unit dan kota penandatanganan dengan data penugasan.
 
 
 5. **Kunci `payload.json` yang dikenali** (semua opsional; flag CLI `--hal`, `--tujuan`, `--isi`, `--keperluan`, `--penandatangan`, `--jabatan`, `--nomor` mengisi kunci yang sama):

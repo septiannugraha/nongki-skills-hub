@@ -228,12 +228,16 @@ def add_kop_surat(doc, unit_kerja: str, alamat: str = "", telepon: str = "",
 
 def add_kop_surat_table(doc, logo_path: str = "",
                         lembaga: str = "BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN",
-                        unit_kerja: str = "PERWAKILAN PROVINSI PAPUA TENGAH",
-                        alamat: str = "Jalan Sam Ratulangi, Kelurahan Oyehe, Distrik Nabire",
-                        wilayah: str = "Kabupaten Nabire, Provinsi Papua Tengah, Kode Pos: 98816",
-                        kontak: str = "Email: papua.tengah@bpkp.go.id, Website: www.bpkp.go.id/papua.tengah"):
+                        unit_kerja: Optional[str] = None,
+                        alamat: Optional[str] = None,
+                        wilayah: Optional[str] = None,
+                        kontak: Optional[str] = None,
+                        *, unit_key: Optional[str] = None):
     """
     Tambahkan kop surat (letterhead) BPKP versi tabel resmi dengan logo.
+
+    Pilih profil dengan unit_key atau nama unit_kerja. Untuk kop khusus, isi
+    unit_kerja dan komponen alamat/kontak secara langsung.
 
     Layout (tabel 1 baris x 2 kolom, borderless, dengan border bawah tebal):
       Kolom kiri  (3.6 cm): Logo BPKP 32 mm x 16 mm (Perban 4/2026)
@@ -245,6 +249,23 @@ def add_kop_surat_table(doc, logo_path: str = "",
         - Baris 5: Email + Website     (regular 10pt, center, line 1.0)
       Garis bawah solid tebal (sz=18, hitam) pada kedua sel.
     """
+    if unit_key is not None or (alamat is None and wilayah is None and kontak is None):
+        if __package__:
+            from .generate_naskah import get_profile
+        else:
+            from generate_naskah import get_profile
+
+        profile = get_profile(unit_key if unit_key is not None else (unit_kerja or "papua_tengah"))
+        unit_kerja = profile["nama_kop_baris2"] if unit_kerja is None else unit_kerja
+        alamat = profile["alamat"] if alamat is None else alamat
+        wilayah = profile["wilayah_kodepos"] if wilayah is None else wilayah
+        if kontak is None:
+            kontak = " | ".join(
+                f"{label}: {profile[field]}"
+                for label, field in (("Telepon", "telepon"), ("E-mail", "email"), ("Website", "website"))
+                if profile.get(field) not in (None, "", "-")
+            )
+
     table = doc.add_table(rows=1, cols=2)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
     table.autofit = False
@@ -294,7 +315,7 @@ def add_kop_surat_table(doc, logo_path: str = "",
         {"text": wilayah, "bold": False, "size": 10, "sa": 1},
         {"text": kontak, "bold": False, "size": 10, "sa": 4},
     ]
-    for i, line in enumerate(lines):
+    for i, line in enumerate(line for line in lines if line["text"]):
         if i == 0:
             p = cell_ktxt.paragraphs[0]
         else:

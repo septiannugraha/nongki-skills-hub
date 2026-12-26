@@ -23,7 +23,6 @@ Usage CLI:
 from __future__ import annotations
 
 import os
-import sys
 import json
 import re
 from copy import deepcopy
@@ -63,44 +62,27 @@ def load_registry() -> Dict[str, Any]:
 
 
 def get_profile(profile_key: str, overrides: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
-    """Dapatkan profil unit kerja dengan opsi fallback dan override."""
+    """Cari profil menurut kunci, nama perwakilan, atau singkatan yang terdaftar."""
+    def normalize(name: str) -> str:
+        key = re.sub(r"[\s._-]+", "_", name.strip().casefold())
+        return re.sub(r"^(?:perwakilan_(?:bpkp_)?)?(?:provinsi_)?", "", key)
+
     profiles = load_profiles()
-    key = profile_key.lower().replace("-", "_").replace(" ", "_")
+    key = normalize(profile_key)
     profile = profiles.get(key)
-    
-    if not profile:
-        # Fallback pencarian parsial
-        for k, v in profiles.items():
-            if key in k or k in key:
-                profile = v.copy()
-                # Mis. "papua_selatan" jatuh ke profil "papua" (Jayapura); beri tahu agar kop dicek.
-                print(f"Peringatan: profil unit '{profile_key}' tidak ada; memakai profil '{k}'.", file=sys.stderr)
+    if key and profile is None:
+        for candidate in profiles.values():
+            names = (candidate["nama_kantor"], candidate["nama_kop_baris2"], *candidate.get("alias", []))
+            if key in {normalize(name) for name in names}:
+                profile = candidate
                 break
+    if profile is None:
+        raise ValueError(f"Profil unit '{profile_key}' tidak ditemukan. Gunakan --list-profiles.")
+    return {**profile, **(overrides or {})}
 
-    if not profile:
-        # Profil default jika tidak ditemukan
-        print(f"Peringatan: profil unit '{profile_key}' tidak ada; kop memakai alamat generik. "
-              "Tambahkan unit ke assets/unit_profiles.json.", file=sys.stderr)
-        profile = {
-            "kode_unit": "PW",
-            "nama_kantor": f"PERWAKILAN BPKP {profile_key.upper()}",
-            "nama_kop_baris1": "BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN",
-            "nama_kop_baris2": f"PERWAKILAN PROVINSI {profile_key.upper()}",
-            "alamat": "Alamat Kantor Perwakilan BPKP",
-            "wilayah_kodepos": "Kode Pos -",
-            "telepon": "-",
-            "faksimile": "-",
-            "email": f"{key}@bpkp.go.id",
-            "website": f"www.bpkp.go.id/{key}",
-            "kota": profile_key.title(),
-            "jabatan_kepala": "Kepala Perwakilan"
-        }
-    else:
-        profile = profile.copy()
 
-    if overrides:
-        profile.update(overrides)
-    return profile
+def format_profile_address(profile: Dict[str, Any]) -> str:
+    return ", ".join(profile[field] for field in ("alamat", "wilayah_kodepos") if profile.get(field))
 
 
 def replace_text_in_paragraph(paragraph, old_text: str, new_text: str) -> bool:
@@ -181,14 +163,16 @@ def apply_unit_kop_text(doc: docx.Document, profile: Dict[str, Any]):
                 run.font.size = Pt(12)
                 run.font.bold = True
         elif "... (alamat)" in t or "… (alamat)" in t:
-            p.text = profile.get("alamat", "")
+            p.text = format_profile_address(profile)
             for run in p.runs:
                 run.font.name = "Arial"
                 run.font.size = Pt(9)
         elif "nomor telepon" in t:
-            telp = profile.get("telepon", "-")
-            faks = profile.get("faksimile", "-")
-            p.text = f"Telepon {telp}, Faksimile {faks}"
+            p.text = ", ".join(
+                f"{label} {profile[field]}"
+                for label, field in (("Telepon", "telepon"), ("Faksimile", "faksimile"))
+                if profile.get(field) not in (None, "", "-")
+            )
             for run in p.runs:
                 run.font.name = "Arial"
                 run.font.size = Pt(9)
@@ -627,12 +611,13 @@ def generate_document(template_key: str,
     kota = profile.get("kota", "Nabire")
     tanggal_naskah = payload.get("tanggal_naskah", f"{kota}, {tgl_indo}")
 
+    alamat_lengkap = format_profile_address(profile)
     replacements = {
         # Pola umum kurung di template
         "... (UNIT KERJA)": profile.get("nama_kop_baris2", ""),
         "… (UNIT KERJA)": profile.get("nama_kop_baris2", ""),
-        "... (alamat)": profile.get("alamat", ""),
-        "… (alamat)": profile.get("alamat", ""),
+        "... (alamat)": alamat_lengkap,
+        "… (alamat)": alamat_lengkap,
         "... (tanggal, bulan, dan tahun)": tanggal_naskah,
         "… (tanggal, bulan, dan tahun)": tanggal_naskah,
         "... (tanggal, bulan dan tahun)": tanggal_naskah,
@@ -725,7 +710,8 @@ def main():
     parser.add_argument("--list", action="store_true", help="Tampilkan semua 46 template yang tersedia")
     parser.add_argument("--list-profiles", action="store_true", help="Tampilkan daftar profil kop unit kerja yang tersimpan")
     parser.add_argument("--jenis", type=str, help="ID template naskah dinas (misal: surat_tugas, nota_dinas, berita_acara)")
-    parser.add_argument("--unit", type=str, default="papua_tengah", help="Kunci profil unit kerja (default: papua_tengah, kalsel, jatim, dki, dll.)")
+    parser.add_argument("--unit", type=str, default="papua_tengah",
+                        help="Kunci atau nama unit penerbit. Lihat --list-profiles (bawaan: papua_tengah).")
     parser.add_argument("--data", type=str, help="Path ke file JSON data masukan")
     parser.add_argument("--output", type=str, help="Path file Word .docx hasil generate")
     parser.add_argument("--kop-mode", type=str, choices=["table", "text"], default="table",
@@ -781,13 +767,16 @@ def main():
     if args.nomor:
         payload["nomor_lengkap"] = args.nomor
 
-    out_file = generate_document(
-        template_key=args.jenis,
-        unit_key=args.unit,
-        data=payload,
-        output_path=args.output,
-        kop_mode=args.kop_mode
-    )
+    try:
+        out_file = generate_document(
+            template_key=args.jenis,
+            unit_key=args.unit,
+            data=payload,
+            output_path=args.output,
+            kop_mode=args.kop_mode
+        )
+    except ValueError as error:
+        parser.error(str(error))
     print(f"[OK] Sukses menyusun naskah dinas: {out_file}")
 
 

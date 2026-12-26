@@ -15,7 +15,46 @@ import docx
 _HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, _HERE)
 
-from generate_naskah import generate_document, load_registry, load_profiles
+from generate_naskah import generate_document, get_profile, load_registry, load_profiles
+from naskah_dinas_helper import add_kop_surat_table
+
+
+def check_regional_letterheads(profiles, output_dir):
+    regional_profiles = {key: value for key, value in profiles.items() if value["kode_unit"].startswith("PW")}
+    assert len(regional_profiles) >= 36
+    assert len({profile["kode_unit"] for profile in regional_profiles.values()}) == len(regional_profiles)
+    assert get_profile("Perwakilan BPKP Provinsi Kalimantan Utara") == regional_profiles["kaltara"]
+    assert get_profile("pbd") == regional_profiles["papua_barat_daya"]
+    try:
+        get_profile("papua_selatan")
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Profil tidak dikenal tidak boleh memakai alamat Papua.")
+
+    for key, profile in regional_profiles.items():
+        for mode in ("table", "text"):
+            output = os.path.join(output_dir, f"kop_{key}_{mode}.docx")
+            generate_document("surat_dinas", key, {"nomor_urut": "1"}, output, kop_mode=mode)
+            doc = docx.Document(output)
+            if mode == "table":
+                letterhead = doc.tables[0].cell(0, 1).text
+            else:
+                letterhead = "\n".join(paragraph.text for paragraph in doc.paragraphs[:8])
+            for field in ("nama_kop_baris2", "alamat", "wilayah_kodepos", "email", "website"):
+                assert profile[field] and profile[field] in letterhead, f"{key} ({mode}): {field}"
+            number_cells = [row.cells[1].text for table in doc.tables for row in table.rows
+                            if len(row.cells) > 1 and row.cells[0].text.startswith("Nomor")]
+            assert any(f"/{profile['kode_unit']}/" in number for number in number_cells), key
+    print(f"[PASS] Kop tabel dan teks untuk {len(regional_profiles)} perwakilan.")
+
+    doc = docx.Document()
+    add_kop_surat_table(doc, unit_key="kaltara")
+    assert regional_profiles["kaltara"]["alamat"] in doc.tables[0].cell(0, 1).text
+    doc = docx.Document()
+    add_kop_surat_table(doc, unit_kerja="UNIT UJI", alamat="Jalan Contoh", wilayah="Kota Uji", kontak="Kontak Uji")
+    assert doc.tables[0].cell(0, 1).text.splitlines()[1:] == ["UNIT UJI", "Jalan Contoh", "Kota Uji", "Kontak Uji"]
+    print("[PASS] Helper kop dengan profil dan isian manual.")
 
 
 def run_tests():
@@ -27,7 +66,6 @@ def run_tests():
     registry = load_registry()
     profiles = load_profiles()
     assert len(registry) == 46, f"Harus ada 46 template, ditemukan {len(registry)}"
-    assert len(profiles) >= 20, f"Harus ada minimal 20 profil unit kerja, ditemukan {len(profiles)}"
     print(f"[PASS] Registry ({len(registry)} template) & Unit Profiles ({len(profiles)} unit) OK.")
 
     # 2. Uji Berbagai Kategori Dokumen
@@ -78,6 +116,7 @@ def run_tests():
     ]
 
     with tempfile.TemporaryDirectory() as tmpdir:
+        check_regional_letterheads(profiles, tmpdir)
         for idx, tc in enumerate(test_cases, 1):
             out_docx = os.path.join(tmpdir, f"test_{tc['jenis']}_{tc['unit']}.docx")
             res_path = generate_document(
