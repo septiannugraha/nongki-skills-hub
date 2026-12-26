@@ -1,36 +1,36 @@
 # Koma, penghubung, dan panjang kalimat
 
-Referensi khusus tesis. Preferensi pengurangan tanda baca dan pertimbangan DrillBit di sini tidak diterapkan pada laporan pengawasan. Kaidah bahasa serta keluwesan umum untuk laporan tersedia dalam referensi mandiri lainnya.
+Referensi ini membahas telaah tesis ketika ada laporan DrillBit. Gunakan [kaidah bahasa](kaidah-bahasa.md) dan [EYD V, Tanda Koma](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/) untuk memutuskan tanda baca berdasarkan konstruksi kalimat.
 
 ## Dasar pemeriksaan
 
-Gunakan [panduan DrillBit](https://guides.drillbitglobal.com/en/reports/ai-content-detection) untuk memahami cakupan laporan. Posisi atau jumlah koma dan panjang kalimat tidak cukup untuk menyimpulkan penyebab sorotan pada suatu bagian.
+Panduan DrillBit menyebut antara lain variasi panjang dan kompleksitas kalimat, stilometri, transisi, serta konstruksi berulang. Panduan itu tidak menetapkan posisi koma, jumlah koma, atau ambang kata untuk mengklasifikasikan sebuah kalimat. Pada cuplikan yang disorot, tentukan tanda baca dari fungsi kalimat dan kebutuhan pembaca. [Panduan laporan DrillBit](https://guides.drillbitglobal.com/en/reports/ai-content-detection)
 
 Gunakan seluruh pemeriksaan berikut untuk menemukan kekakuan yang dapat diperbaiki. Jangan mengeluarkan probabilitas AI dari hitungan tanda baca, panjang kalimat, atau daftar frasa.
 
-## Preferensi utama: minim koma dan titik dua
+## Tanda baca dan keterbacaan
 
-Terapkan hanya pada prosa baru dan penyuntingan tesis sejauh hasilnya tetap luwes. Pilih konstruksi yang tidak memerlukan banyak koma atau titik dua jika sama tepat dan nyamannya. Jika pengurangan tanda baca membuat tulisan kaku atau terputus, pertahankan tanda baca yang benar. Jangan sekadar menghapus tanda baca dari konstruksi yang masih membutuhkannya. Ikuti [keluwesan dan alur informasi](keluwesan.md).
+Ikuti EYD V, termasuk saat menelaah bagian yang disorot DrillBit. Tentukan tanda baca sesuai konstruksi kalimat. Untuk keterangan pembuka, gunakan pilihan koma sesuai butir 14 EYD V jika membantu mencegah salah baca. Jika sisipan atau perincian terlalu menumpuk, susun kembali informasinya, lalu terapkan kaidah EYD V pada hasil suntingan. [EYD V, Tanda Koma](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/) · [Keluwesan dan alur informasi](keluwesan.md)
 
-Seluruh keputusan mengikuti [kaidah bahasa mandiri](kaidah-bahasa.md). Preferensi minim tanda baca tidak membenarkan ejaan salah, fragmen kalimat, atau hubungan logis yang hilang. Setelah restrukturisasi, jalankan pemeriksaan bahasa kembali.
+Jika pengguna meminta pembatasan titik dua, terapkan sesuai struktur dan format tesis. Sesudah restrukturisasi, periksa keutuhan setiap kalimat, hubungan logis, dan tanda bacanya kembali.
 
 - Dahulukan pokok kalimat jika keterangan pembuka tidak diperlukan untuk membatasi makna. Hindari penghubung pembuka yang hanya menjadi kebiasaan.
 - Jadikan keterangan penting sebagai bagian inti kalimat. Pisahkan sisipan atau gagasan tambahan menjadi kalimat tersendiri jika hubungan tetap jelas.
 - Ganti pengantar bertitik dua dengan kalimat lengkap atau integrasikan perinciannya secara wajar. Daftar dapat didahului kalimat lengkap berakhir titik apabila struktur dan pedoman dokumen mengizinkan.
-- Utamakan kalimat ringkas untuk gagasan sederhana. Kalimat lebih panjang tetap dipakai saat diperlukan untuk menjaga hubungan logis dan istilah teknis.
-- Pertahankan koma yang diperlukan dalam perincian atau hubungan klausa. Jika memungkinkan, susun ulang terlebih dahulu agar tanda tersebut tidak lagi diperlukan secara gramatikal. Jangan menghilangkan hubungan syarat, kontras, sebab, atau batas cakupan.
+- Utamakan kalimat ringkas untuk gagasan sederhana. Pengalaman pengguna dengan kalimat sekitar 6–10 kata tidak menjadi batas wajib. Kalimat lebih panjang tetap dipakai saat diperlukan untuk menjaga hubungan logis dan istilah teknis.
+- Jaga agar batas perincian, syarat, kontras, sebab, dan cakupan terbaca jelas. Letakkan koma sesuai konstruksi yang menyatakannya.
 - Jangan memindahkan semua jeda menjadi tanda kurung, titik koma, atau en dash. Hindari rangkaian kalimat pendek yang terputus dan susunan OPS yang dipaksakan.
 - Pertahankan tanda baca pada kutipan langsung, sitasi, bibliografi, angka desimal, data, rumus, URL, nama sumber, serta label atau format yang diwajibkan institusi. Jangan mengubah `0,05` menjadi `005` atau menghapus titik dua pada judul sumber dan label hipotesis yang harus dipertahankan.
 
-Contoh:
+Contoh penyusunan ulang jika pengguna meminta pengurangan titik dua.
 
 "Berdasarkan hasil pemeriksaan, terdapat tiga laporan yang belum disampaikan: laporan A, laporan B, dan laporan C."
 
 Menjadi: "Pemeriksaan menemukan tiga laporan yang belum disampaikan. Laporan tersebut meliputi laporan A, laporan B, dan laporan C."
 
-Titik dua dan koma pembuka dihilangkan melalui restrukturisasi. Koma perincian dipertahankan. Jangan mengklaim versi ini akan mendapat skor tertentu.
+Kalimat pertama menyatakan temuan. Kalimat kedua menyajikan perincian dengan tanda baca sesuai susunannya.
 
-Pada pemeriksaan akhir, tinjau setiap koma dan titik dua dalam prosa yang disunting. Pertahankan jika penghapusannya memerlukan perubahan yang merusak makna, ejaan, atau keterbacaan. Tidak ada target jumlah nol atau rasio tanda baca. Perbaiki typo dan gunakan bold hanya sesuai struktur dokumen atau permintaan pengguna, bukan untuk memengaruhi detektor.
+Pada pemeriksaan akhir, baca paragraf secara utuh. Pastikan batas klausa dan sisipan jelas serta istilah dan cakupan tetap sama. Perbaiki salah ketik dan gunakan huruf tebal sesuai struktur dokumen atau permintaan pengguna.
 
 ## Periksa pembuka dan penghubung menurut fungsi
 
@@ -39,13 +39,13 @@ Daftar berikut contoh terbuka, bukan daftar larangan atau indikator detektor yan
 | Fungsi | Contoh yang perlu dinilai dalam konteks |
 |---|---|
 | Penambahan | Selain itu; di samping itu; lebih lanjut; terlebih lagi |
-| Akibat dan simpulan | Oleh karena itu; oleh sebab itu; dengan demikian; karena itu; jadi; akibatnya |
+| Akibat dan simpulan | Oleh karena itu, oleh sebab itu, dengan demikian, jadi, akibatnya |
 | Kontras dan pembatasan | Namun; meskipun demikian; sebaliknya; di sisi lain; sementara itu |
 | Penjelasan dan penegasan | Artinya; dengan kata lain; dalam hal ini; pada dasarnya; secara khusus |
 | Pengurutan dan rangkuman | Pertama; kedua; selanjutnya; pada akhirnya; secara keseluruhan |
 | Keterangan dan atribusi pembuka | Berdasarkan hasil ...; mengacu pada ...; dalam konteks ...; menurut ... |
 
-Kelompok terakhir bukan semuanya konjungsi. Ejaan dan kebutuhan koma harus diperiksa sesuai konstruksinya; jangan memasang koma otomatis setelah setiap frasa di tabel.
+Kelompok terakhir berisi keterangan dan atribusi pembuka. Tentukan ejaan dan kebutuhan koma sesuai konstruksinya. Gunakan [Tata Bahasa Baku Bahasa Indonesia §8.2.2](https://repositori.kemendikdasmen.go.id/16351/) untuk membedakan penghubung antarkalimat dari konjungsi, keterangan, atau penjelasan di dalam kalimat.
 
 Periksa apakah beberapa kalimat atau paragraf berturut-turut selalu dimulai dengan frasa pendek lalu koma. Tinjau pula penghubung di tengah paragraf dan di dalam kalimat. Variasi kosakata tidak menyelesaikan pola yang tetap sama: mengganti "Selain itu" menjadi "Lebih lanjut" pada susunan yang identik masih dapat terasa mekanis.
 
@@ -53,10 +53,10 @@ Tentukan keputusan dari fungsi: pertahankan penghubung yang memperjelas hubungan
 
 ## Audit koma berdasarkan konstruksi
 
-- **Koma awal:** cari pembuka yang berulang atau menunda pokok kalimat. Letak awal sendiri bukan kesalahan; keterangan waktu, syarat, dan batas cakupan dapat perlu didahulukan.
+- **Pembuka kalimat:** periksa apakah keterangan waktu, syarat, atau batas cakupan membantu pembaca memahami pokok kalimat. Jika keterangan pembuka dipertahankan, terapkan koma sesuai jenis konstruksinya.
 - **Koma bertumpuk:** periksa apakah satu kalimat menanggung pengantar, beberapa sisipan, perincian, dan simpulan sekaligus. Pecah atau rapikan jika beban gagasannya terlalu besar, sambil menjaga cakupan setiap syarat dan negasi.
 - **Koma berirama seragam:** tinjau kalimat berdekatan yang terus memakai pola "pengantar, pernyataan, penjelasan". Ubah konstruksi hanya jika hasilnya lebih mudah dibaca.
-- **Koma yang berfungsi:** pertahankan koma untuk perincian, aposisi, atau hubungan klausa yang memerlukannya. Jangan menghapus koma yang benar hanya untuk mengurangi jumlahnya atau memindahkannya secara acak.
+- **Batas gramatikal:** pertahankan koma pada perincian, aposisi, atau hubungan klausa yang memerlukannya. Gunakan koma opsional pada keterangan pembuka bila membantu mencegah salah baca.
 - **Koma bukan tanda baca prosa:** pisahkan koma desimal, pemisah unsur sitasi, data tabel, dan kutipan langsung dari diagnosis irama. Misalnya `0,05` tidak berarti ada jeda sintaksis.
 
 ## Audit panjang dan kompleksitas kalimat

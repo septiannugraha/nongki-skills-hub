@@ -31,7 +31,7 @@ Pustaka Word yang tersedia dalam skill memberikan bukti implementasi format yang
 
 Bukti XML templat menjelaskan apa yang tercetak pada berkas itu; bukti tersebut tidak menetapkan bahwa seluruh tabel harus menggunakan gaya yang sama. Bila keaslian atau versi templat belum jelas, cocokkan lagi dengan peraturan/format khusus sumbernya.
 
-Bila templat pakta memakai tabel identitas dan tanda tangan berkotak, pertahankan garis luar dan pemisah baris serta kolom. Sesuaikan jumlah halaman dengan jumlah personel.
+Pada contoh pakta unit kerja yang memakai tabel berkotak, pertahankan garis luar lengkap, garis antarkolom, dan garis antarbaris pada tabel identitas serta tanda tangan. Gunakan jumlah halaman yang sesuai dengan jumlah personel.
 
 ## Pemeriksaan Word/Excel
 

@@ -33,13 +33,13 @@ Klaim berderajat tanpa ukuran atau fakta pendamping sering muncul dalam laporan 
 - Setiap bagian diakhiri rangkuman yang hanya mengulang isinya.
 - Kalimat berpanjang hampir sama dan selalu memakai pola subjek–predikat–objek.
 - Penggunaan "selain itu", "lebih lanjut", "di sisi lain", dan "oleh karena itu" secara beruntun meski hubungan antarkalimat sudah jelas.
-- Pembuka "Dengan demikian, ...", "Oleh karena itu, ...", "Selain itu, ...", dan sejenisnya yang menjadi kebiasaan pada setiap paragraf. Periksa manfaat penghubungnya; hapus frasa beserta koma jika berlebih, bukan komanya saja. Pertahankan penghubung yang diperlukan untuk menyatakan hubungan logis.
+- Pembuka "Dengan demikian, ...", "Oleh karena itu, ...", "Selain itu, ...", dan sejenisnya yang menjadi kebiasaan pada setiap paragraf. Periksa manfaat penghubungnya; hapus frasa beserta koma jika berlebih, bukan komanya saja. Pertahankan penghubung yang diperlukan untuk menyatakan hubungan logis. Pengamatan pengguna tentang sorotan DrillBit pada pola ini belum membuktikan bahwa koma dekat awal kalimat menyebabkan deteksi.
 - Konstruksi "bukan hanya ..., melainkan juga ..." yang dipakai sebagai hiasan.
-- **Tanda Pisah (Em Dash `—`)**: Sering muncul otomatis dari model bahasa asing untuk menyelipkan anak kalimat. Dalam teks dinas/audit formal, tanda pisah ini terasa canggung dan harus diganti dengan koma, kurung, atau kalimat aktif yang ditata ulang.
+- **Tanda pisah**. Dalam naskah pengguna ini, gunakan tanda hubung pendek dengan spasi pada sisipan atau pemisah dan tanpa spasi pada rentang. Ikuti [preferensi tanda hubung pendek pengguna](kaidah-bahasa.md#tanda-baca-lain).
 - **Pleonasme & Kerancuan Konjungsi ("dan serta")**:
   - Penggunaan *"dan serta"* secara bergandengan tanpa struktur jeda (misal: *"menyediakan bibit dan serta pupuk"*) merupakan pleonasme/artefak mekanis yang salah kaprah.
-  - Pengabaian distingsi makna antara *"dan"* (penambahan murni berbobot setara) dengan *"serta"* (penyertaan tokoh/dokumen/unsur pengikut atau pendamping).
-  - Kesalahan tanda koma: menambahkan koma sebelum konjungsi pada 2 unsur (*"ayah, dan ibu"* -> salah), atau justru menghilangkan koma sebelum unsur terakhir pada perincian $\ge 3$ unsur (*"buku, pena dan pensil"* -> salah EYD V, harus *"buku, pena, dan pensil"*).
+  - Pilih *dan* untuk penambahan. *Serta* dapat menyatakan penambahan atau penyertaan sesuai konteks.
+  - Periksa batas unsur dan sisipan sebelum menempatkan koma. Dalam koordinasi sederhana, tulis *ayah dan ibu*. Dalam perincian datar, tulis *buku, pena, dan pensil*. Koma di batas aposisi atau sisipan mengikuti fungsi pengapit.
 
 ### Pola naskah laporan formal (telaah, laporan pengawasan, laporan hasil evaluasi)
 
@@ -47,7 +47,7 @@ Pola berikut muncul khas pada laporan formal AI dan paling sering lolos pemeriks
 
 1. **Pembuka dengan keterangan menumpuk sebelum subjek.**
    - *Ciri AI*: "Berdasarkan hasil pembahasan dengan Kepala Regional BGN, Program MBG telah dilaksanakan dengan terbangunnya 36 SPPG." / "Sejauh pengumpulan informasi awal di Kabupaten Nabire, capaian penyaluran MBG menunjukkan bahwa ..."
-   - *Perbaikan*: dahulukan subjek, keterangan menyusul sebagai penjelas. "Program MBG telah berjalan dengan terbangunnya 36 SPPG berdasarkan pembahasan dengan Kepala Regional BGN." Kalimat aktif juga memungkinkan: "Koordinator Wilayah BGN mengidentifikasi kendala pada 8 SPPG" menggantikan "Berdasarkan hasil pemantauan ..., teridentifikasi sejumlah kendala ...".
+   - *Perbaikan* dapat berupa pemendekan keterangan atau penyusunan ulang kalimat. Tempatkan sumber informasi dekat pernyataan yang didukungnya. “Dalam pembahasan dengan Kepala Regional BGN, diperoleh informasi bahwa 36 SPPG telah dibangun untuk pelaksanaan Program MBG.”
 2. **Pembingkaian evaluatif.** Kalimat pembuka simpulan yang merangkum nilai keseluruhan sebelum mengatakan apa pun.
    - *Ciri AI*: "Secara keseluruhan, informasi dari A, B, dan C memperlihatkan dua sisi pelaksanaan program."
    - *Perbaikan*: langsung ke isi. "Dari informasi yang terkumpul, pembangunan SPPG berjalan dengan dukungan ..."
@@ -84,11 +84,11 @@ Pola berikut muncul khas pada laporan formal AI dan paling sering lolos pemeriks
 
 ## Daftar periksa audit cepat naskah laporan formal
 
-1. Pembuka paragraf: apakah subjek muncul sebelum keterangan panjang?
+1. Apakah pembuka paragraf langsung mengantar pembaca ke pokok bahasan dan memperjelas sumber atau cakupan informasi?
 2. Apakah ada kalimat yang isinya hanya merujuk bagian lain dokumen tanpa informasi baru?
 3. Apakah simpulan menyalin angka/daftar dari bagian isi kata per kata?
 4. Apakah setiap klaim evaluatif punya angka atau fakta pendamping?
-5. Apakah transisi (Adapun/Di samping itu/Selain itu/Untuk memenuhi X tersebut) muncul beruntun?
+5. Apakah setiap perpindahan gagasan terbaca jelas dan penghubung yang dipakai menyatakan hubungan yang tepat?
 6. Apakah ada kalimat penutup yang menilai nilai laporan itu sendiri ("menjadi dasar pertimbangan pimpinan ...")?
 7. Apakah sebab-akibat menunjukkan mekanisme, bukan sekadar "X berdampak pada rendahnya Y"?
 8. Apakah ada kata yang sama berulang dalam satu kalimat (di luar istilah teknis)?

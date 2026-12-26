@@ -1,13 +1,21 @@
 ---
 name: humanizer-indonesia
-description: "Tulis dan sunting bahasa Indonesia yang natural untuk tesis dan laporan pengawasan dengan menjaga suara penulis, makna, bukti, sitasi, dan format DOCX. Telaah DrillBit khusus untuk tesis."
+description: "Tulis dan sunting tulisan bahasa Indonesia dalam semua ragam. Gunakan untuk memperjelas kalimat, meluweskan alur, atau menyesuaikan gaya dalam pesan, artikel, tulisan kreatif, surat, laporan, tesis, dan naskah lain. Jaga makna, suara penulis, fakta, dan format. Telaah DrillBit khusus untuk tesis."
 ---
 
 # Humanizer Indonesia
 
 ## Sasaran
 
-Hasilkan tulisan yang terasa ditulis seseorang untuk audiens tertentu, bukan teks yang sekadar dibuat lebih santai. Pertahankan tingkat formalitas, tujuan, fakta, istilah, kutipan, dan suara penulis.
+Gunakan panduan ini untuk semua jenis tulisan bahasa Indonesia. Sesuaikan diksi, susunan kalimat, dan tingkat formalitas dengan tujuan, pembaca, serta media. Untuk tulisan kreatif dan percakapan, pertahankan dialog, irama, pengulangan, atau ragam informal yang sengaja dipakai. Lindungi makna, fakta, istilah, kutipan, dan suara penulis.
+
+Skill ini awalnya dibuat untuk membantu menanggapi penandaan AI oleh DrillBit pada tulisan bahasa Indonesia. Untuk tesis berbahasa Indonesia, gunakan bagian yang ditandai sebagai petunjuk telaah editorial jika laporan tersedia. Nilai mutu naskah dari kejelasan, alur, ketepatan makna, dan suara penulis. Acuan validasi publik penyedia dijelaskan di [telaah detektor](references/telaah-detektor.md#batas-penggunaan-drillbit-untuk-bahasa-indonesia).
+
+Baca [keluwesan dan alur informasi](references/keluwesan.md) untuk memperbaiki frasa rancu, menempatkan negasi dan pembatas, serta memilih kata hubung yang memperjelas hubungan antargagasan. Jika pengguna memberikan contoh revisi, bandingkan dengan kalimat asal dan terapkan pola perbaikannya pada frasa yang menimbulkan masalah serupa.
+
+Untuk memeriksa fungsi, letak, pasangan, atau ejaan suatu kata hubung, gunakan [Tata Bahasa Baku Bahasa Indonesia §8.2.2](https://repositori.kemendikdasmen.go.id/16351/). Kaidah ringkas untuk penyuntingan mandiri tetap tersedia di [kaidah bahasa](references/kaidah-bahasa.md#koma-dan-konjungsi).
+
+## Panduan menurut kebutuhan naskah
 
 Untuk tesis yang memerlukan telaah DrillBit, baca [telaah detektor dan suara penulis](references/telaah-detektor.md). Jangan menjanjikan skor tertentu atau menganggap skor sebagai bukti kepengarangan. Laporan pengawasan tidak menggunakan pemeriksaan atau pertimbangan DrillBit.
 
@@ -15,22 +23,20 @@ Baca [pola dan padanan Indonesia](references/pola-bahasa-indonesia.md) sebelum m
 
 Untuk pembuatan atau penyuntingan tesis dan laporan pengawasan, baca [ragam tesis dan laporan pengawasan](references/ragam-tesis-laporan.md). Terapkan sejak draf pertama, bukan hanya sebagai pemolesan akhir. Ketentuan substansi dan format dari skill bidang tetap berlaku.
 
-Khusus tesis, periksa pula [koma, penghubung, dan panjang kalimat](references/koma-dan-irama.md). Untuk laporan pengawasan, nilai tanda baca, susunan klausa, dan irama berdasarkan kaidah serta keterbacaan biasa tanpa memuat referensi detektor tersebut.
+Khusus tesis, periksa pula [tanda baca dan irama paragraf](references/koma-dan-irama.md). Gunakan [EYD V, Tanda Koma](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/) untuk semua ragam, termasuk tesis dan laporan pengawasan.
 
-Untuk tesis, gunakan konstruksi yang lebih ringkas jika makna dan keterbacaan tetap terjaga. Pada laporan pengawasan, pilih tanda baca sesuai kaidah dan fungsi setiap kalimat.
-
-Baca [keluwesan dan alur informasi](references/keluwesan.md) untuk memilih kata, mengatur fokus kalimat, dan menilai hubungan antarparagraf. Keutuhan makna dan kebakuan menjadi batas; di dalam batas tersebut, utamakan keterbacaan dan suara penulis sebelum pengurangan tanda baca.
+Dalam penelaahan tesis, pilih susunan dan tanda baca berdasarkan kaidah, makna, serta keterbacaan paragraf. Terapkan keputusan ini juga pada bagian yang disorot DrillBit. Penulisan ulang boleh menambah atau mengurangi koma sesuai kebutuhan kalimat.
 
 ## Alur kerja
 
 Skill ini berdiri sendiri. Terapkan kaidah pada bagian Kepatuhan bahasa Indonesia dan baca [kaidah bahasa mandiri](references/kaidah-bahasa.md) sebelum menulis atau menyunting. Tidak perlu memanggil skill ejaan lain. Kaidah berlaku sejak draf pertama dan diperiksa kembali setelah penyuntingan gaya.
 
 1. Kenali jenis teks, audiens, hubungan penulis–pembaca, nada, dan batas panjang.
-2. Tandai ciri mekanis: pembuka generik, klaim besar tanpa bukti, abstraksi berlebihan, daftar tiga serangkai yang dipaksakan, sinonim bergilir, pengulangan kesimpulan, transisi kaku, kalimat dengan irama seragam, serta penggunaan tanda pisah (em dash `—`) yang merupakan artefak bawaan terjemahan/AI kaku. Untuk naskah laporan formal (telaah, laporan pengawasan, hasil evaluasi), gunakan pula daftar periksa khusus ragam laporan pada referensi pola bahasa.
-3. Tulis ulang hanya bagian yang membutuhkan perubahan. Gunakan kata konkret, subjek yang jelas, verba langsung, dan detail yang tersedia dalam sumber.
-4. Variasikan panjang serta bentuk kalimat secara wajar. Jangan sengaja menambahkan kesalahan, slang, humor, opini, atau pengalaman pribadi yang tidak berasal dari penulis.
-5. Baca keras secara mental. Hapus kalimat yang terdengar seperti slogan, presentasi korporat, atau respons chatbot.
-6. Eliminasi seluruh tanda pisah (em dash `—`): ubah menjadi tanda koma, tanda kurung, atau restrukturisasi susunan kalimat menjadi lugas dan formal.
+2. Kenali pokok paragraf dan hubungan antargagasannya. Tandai bagian yang tersendat, misalnya urutan informasi yang melompat, rujukan kabur, klaim tanpa dasar, atau pengulangan tanpa fungsi. Untuk laporan formal, gunakan pula daftar periksa ragam laporan pada referensi pola bahasa.
+3. Sesuaikan lingkup suntingan dengan masalahnya. Perbaiki frasa jika kerancuan bersifat setempat. Jika alurnya terputus, tata ulang kalimat atau paragraf dalam lingkup yang diminta. Pertahankan redaksi yang sudah baik dan gunakan rincian yang tersedia dalam sumber.
+4. Nyatakan hubungan yang perlu diketahui pembaca, misalnya alasan, akibat, urutan, atau pertentangan. Pilih penghubung berdasarkan makna dan ragam. Dalam prosa formal, gunakan bentuk baku yang sesuai, misalnya `Oleh karena itu,` untuk akibat yang didukung sumber. Pertahankan koma sesudah penghubung antarkalimat. Lihat [panduan penghubung](references/keluwesan.md#sambungkan-kalimat-sesuai-makna).
+5. Baca paragraf secara utuh. Periksa apakah pembaca dapat mengikuti perpindahan gagasan, terutama dari temuan ke tindak lanjut. Sesuaikan panjang dan bentuk kalimat dengan isi dan suara penulis.
+6. Periksa fungsi tanda pisah. Dalam naskah pengguna ini, ganti tanda pisah dengan tanda hubung pendek, tanpa spasi pada rentang dan dengan satu spasi di kedua sisinya pada sisipan atau pemisah.
 7. Untuk naskah laporan formal, jalankan daftar periksa audit cepat di bagian akhir referensi pola bahasa sebelum menyatakan selesai.
 8. Lakukan audit makna: angka, nama, negasi, tingkat kepastian, hubungan sebab-akibat, dan kutipan harus tetap sama.
 9. Jalankan pemeriksaan akhir menggunakan daftar periksa pada `references/kaidah-bahasa.md`. Koreksi setelah pemeriksaan harus ditinjau lagi pada bagian yang berubah.
@@ -38,36 +44,24 @@ Skill ini berdiri sendiri. Terapkan kaidah pada bagian Kepatuhan bahasa Indonesi
 ## Kepatuhan bahasa Indonesia
 
 - Periksa huruf kapital, huruf miring/tebal, imbuhan dan kata depan, bentuk terikat, partikel, singkatan, akronim, angka, unsur serapan, tanda baca, serta ketepatan konjungsi berdasarkan referensi mandiri skill ini.
-- Khusus tesis, preferensi minim koma dan titik dua diterapkan melalui konstruksi yang baku. Laporan pengawasan tidak memiliki target pengurangan tanda baca. Pada keduanya, pertahankan tanda baca yang diperlukan. Jangan menulis "Namun hasilnya ..." hanya untuk membuang koma atau "A B dan C" untuk mengurangi koma perincian.
+- Terapkan preferensi tanda baca melalui konstruksi yang baku. Untuk narasi yang pengguna minta tanpa titik koma dan dengan titik dua hanya sebagai pengantar daftar, sambungkan klausa dengan konjungsi yang tepat atau susun ulang menjadi kalimat utuh. Pertahankan koma yang diwajibkan oleh struktur kalimat dan format dokumen yang diminta.
 - Kalimat ringkas tetap harus utuh sesuai konteks. Jangan memecah anak kalimat menjadi fragmen yang kehilangan induknya, menghapus penghubung yang diperlukan, atau mengacak susunan unsur hingga maknanya kabur.
-- Gunakan `dan` atau `serta` sesuai hubungan makna dan struktur, bukan sebagai variasi acak. Pertahankan koma perincian tiga unsur atau lebih dan hindari koma pemisah dua unsur sederhana serta gandengan `dan serta` yang berlebih.
-- Pertahankan koma setelah penghubung antarkalimat dan pada anak kalimat pendahulu bila konstruksinya memerlukan. Pengurangan tanda baca dapat dilakukan melalui restrukturisasi yang tetap mempertahankan hubungan logis.
+- Untuk koma, ikuti EYD V berdasarkan konstruksi hasil suntingan. Gunakan koma pada perincian, anak kalimat, penghubung antarkalimat, dan aposisi sesuai butir yang berlaku. Koma setelah keterangan pembuka dapat dipakai untuk menghindari salah pengertian sesuai butir 14. Pilih `dan` atau `serta` sesuai hubungan makna dan struktur perincian.
 - Titik dua hanya dipakai sesuai fungsi dan struktur. Jangan menaruhnya di antara predikat dan pelengkap perincian langsung. Jika format wajib atau konstruksi memerlukannya, preferensi minim tanda baca tidak menghapus ketentuan tersebut.
-- Hindari em dash sesuai preferensi pengguna dengan memilih alternatif yang baku. En dash tidak dihapus otomatis, tetapi penggunaannya tetap diperiksa menurut fungsi dan pedoman dokumen. Jangan menyebut pilihan tipografi pengguna sebagai ketentuan universal EYD.
+- Terapkan [preferensi tanda hubung pendek](references/kaidah-bahasa.md#tanda-baca-lain) sesuai naskah. Gunakan kaidah resmi EYD V jika diminta secara ketat dan ikuti format wajib dokumen.
 - Lindungi kutipan langsung, nama diri, judul sumber, sitasi, data, rumus, kode, dan URL dari koreksi otomatis. Dalam DOCX, gunakan pemformatan asli untuk huruf miring/tebal dan pertahankan format wajib tesis atau naskah dinas.
 - Jika ringkasan lokal ambigu atau bertentangan dengan sumber resmi, verifikasi langsung melalui EYD V dan KBBI menggunakan tautan dalam referensi mandiri. Jangan memperlakukan aturan gaya, pemaknaan konjungsi, atau preferensi pengguna sebagai kaidah resmi tanpa dasar.
 
-Hasil dianggap selesai setelah audit makna dan audit bahasa lulus. Skor detektor yang rendah tidak menggantikan keduanya.
+Hasil dianggap selesai setelah alur paragraf, ketepatan makna, dan kaidah bahasa diperiksa. Tinjau kembali bagian yang maknanya harus ditebak pembaca. Skor detektor tidak menentukan hasil pemeriksaan tersebut.
 
-## Eliminasi Tanda Pisah (Em Dash `—`)
+## Penyesuaian Tanda Pisah
 
-Hindari em dash sesuai preferensi pengguna untuk naskah ini. Tanda baca bukan bukti penggunaan AI; penggantiannya merupakan keputusan editorial. Pertahankan tanda dalam kutipan langsung, judul sumber, atau data yang harus disalin persis.
+Dalam naskah pengguna ini, ganti em dash (`—`) dan en dash (`–`) yang berfungsi sebagai tanda pisah dengan tanda hubung pendek (`-`).
 
-Bedakan karakter secara eksplisit: em dash `—` (U+2014) tidak dipakai dalam prosa yang disunting; en dash `–` (U+2013) boleh sesuai fungsinya dan tidak menjadi sasaran penghapusan otomatis. Jangan mengganti semua em dash menjadi en dash secara mekanis. Untuk rentang dalam naskah dinas/audit, ikuti konvensi `s.d.` di bawah.
+- **Rentang**. Tulis tanpa spasi, misalnya `33-42 relawan` atau `Senin-Jumat`.
+- **Sisipan dan pemisah**. Tulis satu spasi pada kedua sisinya, misalnya `Pemerintah daerah - melalui Dinas Pertanian - menetapkan target produksi` atau `Lampiran 1 - Data Penerima Manfaat`.
 
-### Pedoman Penggantian Em Dash:
-1. **Gunakan Tanda Koma (`,`)**: Apabila tanda pisah dipakai untuk aposisi atau klausa selaan sederhana.
-   - *Ciri AI*: "Pemerintah daerah—melalui Dinas Pertanian—belum menetapkan target produksi."
-   - *Alami & Baku*: "Pemerintah daerah, melalui Dinas Pertanian, belum menetapkan target produksi."
-2. **Gunakan Tanda Kurung (`(...)`)**: Apabila keterangan sela bersifat penjelasan teknis pelengkap atau rincian opsional.
-   - *Ciri AI*: "Penyaluran bantuan pupuk—khususnya NPK dan urea—tidak tepat waktu."
-   - *Alami & Baku*: "Penyaluran bantuan pupuk (khususnya NPK dan urea) tidak tepat waktu."
-3. **Restrukturisasi Kalimat**: Pecah kalimat yang terlalu berbelit atau ganti menjadi konstruksi aktif langsung tanpa tanda pisah.
-   - *Ciri AI*: "Strategi ini diterapkan untuk mendorong pertumbuhan ekonomi—suatu target yang telah dicanangkan sejak tahun lalu."
-   - *Alami & Baku*: "Strategi ini diterapkan untuk mendorong pertumbuhan ekonomi. Target tersebut telah dicanangkan sejak tahun lalu."
-4. **Rentang Nilai atau Waktu**: Dalam naskah dinas dan pelaporan audit formal, gunakan kata "sampai dengan" (atau singkatan baku `s.d.`) daripada tanda pisah.
-   - *Ciri AI*: "Periode pelaksanaan tahun 2024—2026."
-   - *Alami & Baku*: "Periode pelaksanaan tahun 2024 s.d. 2026."
+Pertahankan tanda dalam kutipan langsung, judul sumber yang disalin persis, dan data yang harus disalin apa adanya.
 
 ## Pilihan keluaran
 
@@ -104,4 +98,4 @@ def add_runs_with_italic(p, text):
 
 ### Audit Deterministik Wajib (Bukan Opsional)
 
-Untuk dokumen panjang, pindai pola editorial pada `references/pola-bahasa-indonesia.md`, lalu tinjau dalam konteks. Temuan regex adalah kandidat pemeriksaan, bukan klasifikasi AI atau perintah penggantian otomatis. Periksa em dash sesuai preferensi pengguna dan penanda Markdown yang bocor ke DOCX; kecualikan kutipan, data, dan simbol literal yang sah. Kalimat lebih dari 60 kata merupakan kandidat pemecahan, bukan kesalahan otomatis. Audit makna tetap menentukan keputusan akhir.
+Untuk dokumen panjang, pindai pola editorial pada `references/pola-bahasa-indonesia.md`, lalu tinjau dalam konteks. Temuan regex adalah kandidat pemeriksaan, bukan klasifikasi AI atau perintah penggantian otomatis. Periksa penggantian tanda pisah pada sisipan, pemisah, dan rentang sesuai preferensi pengguna serta penanda Markdown yang bocor ke DOCX; kecualikan kutipan, data, dan simbol literal yang sah. Kalimat lebih dari 60 kata merupakan kandidat pemecahan, bukan kesalahan otomatis. Audit makna tetap menentukan keputusan akhir.

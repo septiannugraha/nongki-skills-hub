@@ -12,12 +12,12 @@ Jika pengguna menyediakan contoh tulisan yang mewakili gayanya, gunakan sebagai 
 - Hubungkan kalimat melalui pokok bahasan dan rujukan yang jelas. Hindari pembuka otomatis "Dengan demikian, ...", "Oleh karena itu, ...", dan "Selain itu, ..." bila tidak diperlukan. Pertahankan penghubung dan koma jika membantu pembaca memahami hubungan logis.
 - Hindari kalimat pengisi, pujian terhadap nilai tulisan sendiri, simpulan berulang, serta penggantian istilah teknis dengan sinonim yang mengaburkan konsep.
 - Jangan memaksakan nada percakapan, salah ketik, ketidakteraturan, atau pengalaman pribadi untuk menghasilkan kesan manusiawi.
-- Em dash tidak dipakai dalam prosa yang disunting. En dash boleh sesuai fungsinya. Pertahankan ketepatan ejaan dan format institusi.
+- Untuk tanda pisah pada rentang, sisipan, dan pemisah, terapkan [preferensi tanda hubung pendek pengguna](kaidah-bahasa.md#tanda-baca-lain) sesuai dengan format wajib institusi.
 - Susun fokus informasi dan pilih kata yang wajar sesuai [pedoman keluwesan](keluwesan.md). Jangan mengorbankan alur paragraf atau menghasilkan deret kalimat pendek. Pertahankan tanda baca yang diperlukan serta format kutipan, sitasi, data, dan unsur wajib dokumen.
 
 ## Tesis
 
-Khusus tesis, terapkan preferensi minim koma dan titik dua jika tetap natural sesuai [pedoman koma dan irama](koma-dan-irama.md). Telaah DrillBit dapat digunakan dalam mode ini sesuai permintaan pengguna.
+Untuk tesis, tempatkan koma sesuai fungsi gramatikal dan kebutuhan pembaca. Telaah DrillBit dapat digunakan sesuai permintaan pengguna. Ikuti [panduan tanda baca dan irama](koma-dan-irama.md) saat menyunting bagian yang disorot.
 
 Gunakan bersama `tesis-pascasarjana-ut` ketika konteksnya tesis SPs-UT. Humanisasi mengatur bahasa; pedoman akademik mengatur struktur, metodologi, dan sitasi.
 
@@ -35,7 +35,7 @@ Menjadi: "Wawancara dilakukan untuk mengetahui alasan keterlambatan penyusunan l
 
 ## Laporan pengawasan
 
-Tidak memerlukan DrillBit. Jangan menilai atau mengubah laporan berdasarkan dugaan sinyal detektor, target skor, target panjang kalimat, atau preferensi minim koma/titik dua yang berasal dari pembahasan tesis. Gunakan tanda baca berdasarkan kaidah dan kebutuhan pembaca.
+Tidak memerlukan DrillBit. Jangan menilai atau mengubah laporan berdasarkan dugaan sinyal detektor, target skor, atau target panjang kalimat. Gunakan tanda baca berdasarkan kaidah, kebutuhan pembaca, dan preferensi yang berlaku untuk laporan tersebut.
 
 Gunakan bersama `laporan-pengawasan-bpkp` ketika menyusun laporan BPKP dan `tata-naskah-dinas-bpkp` ketika mengatur format naskah dinas. Pertahankan atribut temuan sesuai jenis penugasan; jangan memaksakan temuan audit pada semua jenis laporan.
 

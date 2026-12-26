@@ -4,10 +4,17 @@
 > [!important] PRINSIP KEUTAMAAN TEMPLATE PENGGUNA (PRIORITAS 1 - MUTLAK)
 > Format dan struktur laporan pengawasan di lingkungan BPKP **tidak seragam dan tidak kaku**. Setiap unit kerja dan penugasan pengawasan (evaluasi pembiayaan daerah, tata kelola ketahanan pangan, audit kinerja, audit kepatuhan, notisi hasil pengawasan, dll.) memiliki template dan petunjuk teknis masing-masing.
 >
-> 1. **Jika pengguna menyediakan template / draf dokumen**: **Wajib mematuhi format template pengguna 100%**. Jangan merombak susunan, jangan mengubah laporan bentuk surat menjadi bab panjang (atau sebaliknya), dan **DILARANG** memaksakan struktur Laporan Ketapang atau laporan terdahulu lainnya.
+> 1. **Jika pengguna menyediakan templat atau draf**, ikuti jenis naskah dan susunan bagian yang dipilih. Terapkan [panduan membaca templat](#penyusunan-dari-contoh-format) sebelum menyalin isi ke laporan.
 > 2. **Jika pengguna TIDAK menyediakan template**: Tanyakan apakah yang dibutuhkan adalah **Bentuk Surat (Ringkas)** atau **Bentuk Bab (Panjang)**, lalu gunakan acuan format standar di bawah ini.
 
 ---
+
+## Penyusunan dari Contoh Format
+
+- Bedakan bagian naskah yang akan terbit dari penanda dalam contoh PDF atau Word. Judul seperti `FORMAT LAPORAN HASIL EVALUASI` yang berfungsi sebagai label formulir, teks `KOP SURAT` yang menandai lokasi kop, petunjuk pengisian, dan narasi contoh dikeluarkan atau diganti dengan isi yang diminta. Pertahankan judul laporan yang memang menjadi bagian naskah.
+- Jika pengguna menentukan beberapa acuan, gunakan masing-masing untuk fungsi yang disebut. Misalnya, ambil susunan dari PDF, kop dan pola metadata dari contoh Word, serta fakta dari kertas kerja. Jika kop bersumber dari Word, salin komponen aslinya beserta logo dan periksa hasil render.
+- Ikuti [indentasi butir dan tabel](../SKILL.md#123-sistem-tab-stop--hierarki-indentasi-presisi-hanging-indent-cascade). Susun uraian dan kutipan sesuai isi yang didukung bukti. Ikuti jumlah halaman dan pemisah halaman yang secara khusus ditetapkan. Pada templat yang hanya menetapkan susunan, biarkan narasi mengalir dengan menjaga posisi judul dan blok penutup. Pertahankan ukuran huruf dan spasi yang sesuai dengan format.
+- Setelah dirender, periksa seluruh bagian, urutan, tingkat penomoran, dan tabel terhadap templat. Cocokkan nomor, tanggal, dan penanda tangan dengan keluaran ini.
 
 ## 1. Bentuk 1: Laporan Bentuk Surat (Format Pendek / Ringkas)
 
@@ -15,8 +22,7 @@ Sesuai Peraturan BPKP Nomor 4 Tahun 2026 Lampiran Bab V C angka 5 dan Gambar V.3
 
 ### A. Kepala Laporan
 - **Kop Naskah Dinas**: Gunakan kop resmi dari contoh yang ditetapkan. Pertahankan logo, teks, garis, dan jarak kop. Detail tebal garis mengikuti contoh yang berlaku.
-- **Metadata**: Terdiri dari baris `Nomor`, `Lampiran`, `Hal`, dan `Tanggal`.
-  - *Catatan Penting Pencegahan Duplikasi*: Jika kop surat template pengguna sudah memuat baris Nomor/Lampiran/Hal, perbarui nilainya secara *in-place*. Jangan menambahkan tabel metadata kedua!
+- **Metadata**. Isi `Nomor`, `Lampiran`, `Hal`, dan penanggalan pada posisi yang sudah disediakan. Untuk format dengan tanggal di kanan, sejajarkan dengan baris nomor. Ikuti [pengisian nomor dan tanggal](../SKILL.md#114a-nomor-dan-tanggal-laporan-yang-disiapkan) ketika nomor urut atau angka tanggal harus kosong.
 - **Tujuan Surat**: `Yth. [Nama Jabatan Mitra]` diikuti `di [Nama Kota]`.
 
 ### B. Batang Tubuh Laporan
@@ -85,7 +91,7 @@ Disampaikan dengan kop surat resmi BPKP dan klausul distribusi terbatas kepada a
 
 ### F. BAB III: Hasil Pengawasan (Kerangka Temuan 5C)
 Setiap temuan diuraikan secara runut:
-1. **Kondisi**. Nyatakan hasil pengujian secara langsung dan cantumkan bukti yang diperlukan.
+1. **Kondisi**. Buka dengan kesenjangan yang terbukti, lalu tempatkan ukuran, pembanding, dan hasil uji petik sebagai bukti pendukung.
 2. **Kriteria**. Untuk penyimpangan yang terbukti, tulis satu paragraf yang diawali `Hal ini tidak sesuai dengan`. Lanjutkan dengan jenis, nomor, tahun, dan judul resmi peraturan, lalu pasal/ayat/huruf/angka, dan bunyi ketentuan dalam tanda petik dua lurus (`"`).
 3. **Penyebab**. Rumuskan sebab yang terbukti dengan pembuka `Hal ini disebabkan oleh`.
 4. **Akibat**. Awali dengan `Akibatnya,` lalu jelaskan dampak nyata atau risiko yang didukung.

@@ -432,7 +432,7 @@ Pakta Integritas merupakan komitmen etika dan integritas tim. Gunakan format khu
   - Tipografi: Arial konsisten (Judul 13pt bold, Subjudul/Isi 10.5–11pt spasi 1.15, Tabel TTD 10pt spasi 1.0).
   - Poin Komitmen: 7 butir komitmen integritas menggunakan penomoran multilevel native Word (`<w:numPr>`) dengan *hanging indent* rapi.
 - **Tabel Penandatangan Tim (Struktur Berjenjang):**
-  - Pada templat pakta dengan **tabel identitas dan tanda tangan berkotak**, pertahankan garis luar, antarkolom, dan antarbaris; jangan menggantinya dengan gaya horizontal saja.
+  - Jika contoh pakta unit kerja memakai tabel identitas dan tanda tangan berkotak, **pertahankan garis luar lengkap (atas, bawah, kiri, kanan), pemisah kolom, dan pemisah baris** saat membuat ulang.
   - Ketentuan di atas mengikuti **contoh pakta unit kerja**, bukan klaim bahwa Peraturan BPKP 4/2026 secara khusus mewajibkan satu bentuk border pakta. BAB V-C.14 (hlm. 149–150) mengatur surat pernyataan secara umum dan BAB V-C.20 (hlm. 158) mengatur desain formulir sesuai kebutuhan/ketentuan khusus. Untuk unit atau templat berbeda, periksa format sumbernya.
   - **Garis luar tabel berbeda dari bingkai ilustrasi halaman.** Bingkai besar yang mengelilingi contoh naskah pada lampiran TND tidak otomatis merupakan border halaman yang harus disalin ke dokumen keluaran.
   - Memuat seluruh peran tim: Penanggung Jawab, Pengendali Mutu/Teknis (Dalnis), Ketua Tim, dan Anggota Tim lengkap dengan NIP.

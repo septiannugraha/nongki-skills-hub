@@ -2,13 +2,11 @@
 
 Mode khusus tesis. Jangan gunakan referensi ini untuk menilai atau menyunting laporan pengawasan berdasarkan detektor. Penyuntingan laporan tetap mengutamakan bahasa baku, keluwesan, bukti, dan ketepatan substansi.
 
-## Batas pengetahuan
+## Batas penggunaan DrillBit untuk bahasa Indonesia
 
-Skor detektor merupakan estimasi pola teks, bukan bukti siapa penulisnya. Bahasa Indonesia sebagai penyebab skor tinggi adalah hipotesis yang memerlukan bukti. Jangan menyebut suatu suntingan berhasil menurunkan skor tanpa pemeriksaan nyata pada versi sebelum dan sesudah. Jangan menyamakan persentase teks yang ditandai dengan probabilitas penulis menggunakan AI.
+Skill ini dibuat untuk membantu penulis menanggapi penandaan DrillBit, terutama pada tesis berbahasa Indonesia. Pada naskah bahasa Indonesia, gunakan skor sebagai bahan peninjauan terbatas jika pengguna menyertakan hasilnya. Penilaian mutu dan kepengarangan memerlukan telaah manusia atas naskah, sumber, dan proses penyusunannya. Klaim perubahan skor memerlukan hasil pemeriksaan nyata terhadap kedua versi dokumen.
 
-Sumber penyedia yang diperiksa pada 11 November 2026:
-- [Panduan laporan DrillBit](https://guides.drillbitglobal.com/en/reports/ai-content-detection): hasil probabilistik dan perlu penilaian manusia.
-- [Metodologi DrillBit](https://drillbitglobal.com/ai_detection): menyebut prediktabilitas, variasi kalimat, stilometri, koherensi, pola frasa, dan keragaman kosakata. Evaluasi yang dijelaskan mencakup bahasa Inggris. Ini klaim penyedia, bukan validasi independen untuk bahasa Indonesia. Periksa dokumentasi terbaru bila diminta memastikan cakupan bahasa atau kinerja saat ini.
+Dokumentasi penyedia yang diperiksa pada 15 Desember 2026 menyatakan bahwa unggahan berbahasa Indonesia dapat memperoleh laporan AI. Halaman metodologinya menyebut evaluasi yang divalidasi mencakup dokumen berbahasa Inggris. Keandalan skor untuk naskah berbahasa Indonesia masih belum ditetapkan oleh sumber tersebut. Perlakukan skor sesuai batas bukti ini. [Panduan unggah DrillBit](https://guides.drillbitglobal.com/en/personal/user/file-upload) · [Metodologi DrillBit](https://drillbitglobal.com/ai_detection) · [Panduan laporan DrillBit](https://guides.drillbitglobal.com/en/reports/ai-content-detection)
 
 Jangan mengubah daftar fitur menjadi resep manipulasi statistik. Tidak ada target perplexity, panjang kalimat, rasio kosakata, atau daftar kata yang terbukti menjamin hasil DrillBit.
 
@@ -24,7 +22,7 @@ Jangan mengubah daftar fitur menjadi resep manipulasi statistik. Tidak ada targe
 
 ## Pemeriksaan tambahan dari panduan DrillBit
 
-Sebelum menyunting berdasarkan laporan, periksa bahasa yang tercantum, jumlah kata hasil ekstraksi, bagian yang dikecualikan, serta lokasi blok yang disorot. Bahasa laporan yang tidak sesuai naskah atau ekstraksi yang tidak lengkap memerlukan klarifikasi teknis sebelum skor dijadikan dasar penyuntingan. Jangan menganggap pilihan bahasa antarmuka membuktikan dukungan model untuk bahasa Indonesia. Panduan laporan menyebut profil bahasa, sedangkan halaman evaluasi menyebut bahasa Inggris; keduanya belum menjelaskan validitas pengukuran bahasa Indonesia pada akun/versi pengguna.
+Sebelum menelaah laporan, periksa bahasa yang tercantum, jumlah kata hasil ekstraksi, bagian yang dikecualikan, dan letak sorotan. Catat ketidaksesuaian bahasa atau ekstraksi sebagai batas teknis laporan. Nilai setiap bagian yang disorot dengan membaca paragraf dan memeriksa hubungan gagasan, ketepatan istilah, serta dasar faktanya. Gunakan [kaidah koma dan konjungsi](kaidah-bahasa.md#koma-dan-konjungsi) jika keputusan suntingan menyangkut hubungan di dalam atau di antara kalimat.
 
 Panduan juga menyebut empat lapisan analisis tambahan. Berikut penerapannya sebagai pertanyaan editorial, bukan aturan resmi untuk menurunkan skor:
 
@@ -43,7 +41,7 @@ Sumber: [Panduan laporan, bagian Submission Information, Methodology, dan Highli
 
 ### Penghubung formulaik di awal kalimat
 
-Periksa fungsi penghubung pada bagian yang disorot. Sorotan di dekat koma tidak cukup untuk menyimpulkan bahwa posisi koma menyebabkan deteksi.
+Jika laporan menyorot kalimat berawalan “Dengan demikian, …” atau “Oleh karena itu, …”, tinjau hubungan logisnya dalam paragraf. Dokumentasi penyedia tidak memberi dasar untuk menisbatkan sorotan pada posisi atau jumlah koma. Tentukan tanda baca menurut fungsi dan keterbacaan kalimat.
 
 - Periksa apakah pembuka tersebut menyampaikan simpulan atau hubungan sebab-akibat yang memang didukung kalimat sebelumnya.
 - Jika hanya menjadi pembuka rutin dan hubungan tetap jelas tanpa penghubung, hapus seluruh frasa pembuka beserta komanya. Jangan sekadar membuang koma setelah konjungsi yang memerlukannya.

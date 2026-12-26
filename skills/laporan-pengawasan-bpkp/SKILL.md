@@ -2,24 +2,19 @@
 name: laporan-pengawasan-bpkp
 description: "Susun dan revisi laporan pengawasan BPKP (LHP/LHE/LHR/Notisi/BA Exit), simpulan kertas kerja, dan ikhtisar TEO. Padankan bukti, rumuskan temuan 5C dan rekomendasi, serta ikuti tata naskah dinas."
 metadata:
-  tags: [bpkp, laporan-pengawasan, lhp, lhe, lhr, notisi, temuan-audit, 5c, iia, audit-internal, eyd-indonesia, humanizer-indonesia, tata-naskah-dinas-bpkp, peraturan-bpkp-4-2026]
+  tags: [bpkp, laporan-pengawasan, lhp, lhe, lhr, notisi, temuan-audit, 5c, iia, audit-internal, eyd-indonesia, penyuntingan-laporan, tata-naskah-dinas-bpkp, peraturan-bpkp-4-2026]
 ---
 
-# Laporan Pengawasan BPKP (Master Integrated Skill)
+# Laporan Pengawasan BPKP
 
-Skill ini membantu menyusun laporan hasil pengawasan internal (Laporan Hasil Pemeriksaan/LHP, Laporan Hasil Evaluasi/LHE, Laporan Hasil Reviu/LHR, Notisi) sesuai prinsip Global Internal Audit Standards (IIA Standard 15.1) yang diadaptasi ke dalam konteks BPKP.
+Gunakan skill ini untuk menyusun laporan hasil pengawasan, termasuk laporan hasil pemeriksaan (LHP), laporan hasil evaluasi (LHE), laporan hasil reviu (LHR), dan notisi, berdasarkan bukti, standar pengawasan, serta tata naskah dinas BPKP.
 
-> [!important] MASTER INTEGRATED SKILL (ALL-IN-ONE) — TIDAK PERLU PEMANGGILAN TERPISAH
-> Skill ini dirancang secara mandiri memuat seluruh kapabilitas:
-> 1. **Tata Naskah Dinas BPKP (Peraturan BPKP Nomor 4 Tahun 2026)**: Kop surat tabel resmi, penomoran, penanda tangan, etika WBS & anti-suap/gratifikasi.
-> 2. **Humanizer Indonesia (Gaya Auditor Profesional)**: Bahasa lugas, objektif, menghilangkan artefak bot, tidak mekanis.
-> 3. **Pemeriksaan EYD V**: Ejaan, huruf kapital, tanda baca, kata depan, partikel, serapan.
-> **Auditor/Asisten AI WAJIB menjalankan seluruh kaidah ini secara terpadu dalam satu siklus pengerjaan tanpa meminta pengguna memanggil skill eyd-indonesia, humanizer-indonesia, atau tata-naskah-dinas-bpkp secara terpisah.**
+Mulai penyusunan dari uraian temuan menurut Bagian 3. Sunting alur narasi menurut Bagian 7 dan terapkan EYD V sebelum menata dokumen. Gunakan skill penyunting tambahan, termasuk humanizer-indonesia, sesuai arahan pengguna.
 
 ---
 
 > [!caution] HIERARKI KEUTAMAAN FORMAT: TEMPLATE PENGGUNA ADALAH PRIORITAS 1 (MUTLAK)
-> 1. **Template-First Principle**: Jika pengguna menyediakan atau merujuk file template/draf laporan tertentu (misal: Evaluasi Pembiayaan Daerah, Notisi Pembahasan, LHP Kinerja, atau dokumen berformat surat pendek), **FORMAT DAN STRUKTUR TEMPLATE PENGGUNA TERSEBUT MENJADI ACUAN TERTINGGI**.
+> 1. **Templat pengguna menentukan format dan struktur.** Pertahankan bagian, urutan, judul substantif, tabel, dan tingkat penomoran. Saat mengisi PDF atau Word contoh, keluarkan label pengenal format, petunjuk pengisian, dan narasi ilustratif. Gunakan [panduan membaca templat](references/template-format.md#penyusunan-dari-contoh-format).
 > 2. **Dilarang Overfitting Contoh Ketapang**: Dokumen contoh (seperti Laporan Ketapang atau contoh di `references/template-format.md`) adalah **contoh kasus multi-lokus berskala besar**, BUKAN cetak biru wajib untuk semua laporan. **DILARANG** merombak atau memaksakan susunan dokumen pengguna menjadi bab-bab Ketapang jika pengguna sudah memiliki template sendiri!
 > 3. **Pencegahan Duplikasi Metadata (Nomor, Lampiran, Hal)**: Jika template dokumen pengguna sudah memiliki baris/tabel kop dan metadata `Nomor`, `Lampiran`, `Hal`, **LAKUKAN PENGISIAN / PERBAIKAN SECARA IN-PLACE**. Dilarang keras menyisipkan tabel metadata tambahan yang mengakibatkan penulisan Nomor, Lampiran, Hal tertulis dua kali!
 > 4. **Nomor dan tanggal laporan**: Pertahankan komponen yang sudah ditetapkan pengguna atau sumber yang berwenang. Sisakan ruang bagi nomor urut dan bagian tanggal yang belum ditetapkan. Lihat Bagian 11.4a.
@@ -112,11 +107,13 @@ Atas hasil evaluasi yang telah disampaikan, pihak [Pemerintah Daerah / OPD terka
 
 ### Kunci Penulisan 5C dalam Konteks BPKP
 
-- **Kondisi**. Mulai paragraf dengan temuan pokok. Jelaskan pelaku, kegiatan, kesenjangan, ukuran, dan contoh yang menerangkan maknanya. Nyatakan hasil telaah, konfirmasi, observasi, atau pemadanan langsung dalam bahasa pengawasan. Simpan pemetaan sel dan dokumen sebagai jejak kerja.
-- **Kriteria**. Untuk penyimpangan yang terbukti, tulis satu paragraf yang dimulai dengan `Hal ini tidak sesuai dengan`, diikuti identitas lengkap peraturan (jenis, nomor, tahun, dan judul resmi), letak ketentuan (pasal, ayat, huruf, atau angka sesuai naskah), lalu bunyi ketentuan dalam tanda petik dua lurus (`"`). Pilih satu ketentuan yang paling langsung menjawab kondisi. Gunakan [alur pencarian dan verifikasi kriteria](references/kertas-kerja-ke-laporan.md#kriteria-penyebab-dan-tindak-lanjut). Jika pembanding berasal dari rancangan evaluasi, nyatakan sebagai tolok ukur evaluasi.
-- **Penyebab**. Telusuri dengan 5 Why. Uji tiap jawaban terhadap dokumen atau konfirmasi, lalu berhenti pada sebab terdalam yang dapat ditopang bukti. Awali dengan `Hal ini disebabkan oleh`. Simpan pertanyaan terbuka dalam catatan verifikasi jika perlu.
-- **Akibat**. Hubungkan kesenjangan dengan dampak yang teramati atau risiko yang dapat dijelaskan. Pertahankan tingkat kepastian bukti.
-- **Rekomendasi**. Pilih satu tindakan utama untuk setiap rangkaian sebab dan dampak. Utamakan perbaikan sebab jika layak dan cukup cepat untuk mencegah dampak material. Utamakan pengurangan dampak jika penundaan dapat memperbesar dampak material atau perbaikan sebab belum layak dilakukan, selama tindakan dapat mengurangi dampak secara nyata. Sebutkan penerima, pelaksana berwenang, hasil kerja yang dapat diperiksa, dan mitra yang diperlukan. Tempatkan rekomendasi sesuai template atau arahan terakhir. Jika dipusatkan di bagian akhir, padankan setiap tindakan dengan temuan dan sasarannya, lalu hapus salinan di bawah temuan. Lihat [Panduan Rekomendasi Berjenjang](references/rekomendasi-berjenjang.md#memilih-tindakan-utama).
+- **Kondisi**. Tulis secara deduktif. Kalimat pertama menyatakan kesenjangan yang terbukti dan besarannya jika terukur. Susul dengan realisasi, pembanding, periode, dan hasil pengujian yang menjelaskannya. Setelah menyatakan selisih daftar, gunakan hasil uji petik untuk menerangkan hasil pada sampel. Simpan pemetaan bukti di catatan kerja.
+- **Kriteria**. Untuk penyimpangan yang terbukti, awali dengan `Hal ini tidak sesuai dengan`. Tulis identitas lengkap peraturan, letak ketentuan, dan petikan bunyi yang relevan dalam tanda petik dua lurus (`"`). Jika dasarnya pembanding evaluasi, nyatakan tolok ukur dan cara ukurnya. Cek lingkup, masa berlaku, serta pengecualian sebelum menyimpulkan ketidaksesuaian. Lihat [verifikasi kriteria](references/kertas-kerja-ke-laporan.md#kriteria-penyebab-dan-tindak-lanjut).
+- **Penyebab**. Uji rantai 5 Why terhadap bukti penugasan dan berhenti pada sebab terdalam yang terbukti. Awali sebab itu dengan `Hal ini disebabkan oleh`. Tempatkan pertanyaan lanjutan, termasuk hal yang masih perlu konfirmasi, di catatan reviu. Jika bukti baru mendukung kondisi tanpa sebab yang dapat dinyatakan, batasi uraian pada hasil yang terbukti.
+- **Akibat**. Awali dengan `Akibatnya,` jika laporan memakai pola 5C eksplisit. Sebutkan dampak yang terjadi atau risiko yang ditimbulkan kondisi, dengan tingkat kepastian sesuai bukti.
+- **Rekomendasi**. Gunakan pembuka `Kami rekomendasikan kepada [jabatan] agar …` jika format menghendaki rekomendasi naratif eksplisit. Pilih satu tindakan utama untuk setiap rangkaian sebab dan dampak. Utamakan perbaikan sebab jika layak dan cukup cepat untuk mencegah dampak material. Utamakan pengurangan dampak jika penundaan dapat memperbesar dampak material atau perbaikan sebab belum layak dilakukan, selama tindakan dapat mengurangi dampak secara nyata. Sebutkan penerima, pelaksana berwenang, hasil kerja yang dapat diperiksa, dan mitra yang diperlukan. Tempatkan rekomendasi sesuai template atau arahan terakhir. Jika dipusatkan di bagian akhir, padankan setiap tindakan dengan temuan dan sasarannya, lalu hapus salinan di bawah temuan. Lihat [Panduan Rekomendasi Berjenjang](references/rekomendasi-berjenjang.md#memilih-tindakan-utama).
+
+Jika templat meminta uraian 5C di bawah subbutir, sajikan setiap atribut dalam paragraf tersendiri tanpa membuat bab atau nomor tambahan. Pada butir tanpa kesenjangan atau tanpa kejadian yang dapat diuji, uraikan hasil dan cakupan pengujian.
 
 ### Uji kelayakan rekomendasi
 
@@ -198,12 +195,15 @@ Untuk dokumen yang dibangun dari nol atau tanpa template numbering bawaan, gunak
 
 ---
 
-## 7. Humanisasi Bahasa (Built-In)
+## 7. Penyuntingan Bahasa Laporan
 
-Setiap teks laporan yang dihasilkan harus terasa ditulis oleh auditor profesional untuk audiens tertentu (Bupati, Kepala OPD, Deputi), bukan teks yang terasa generik atau mekanis.
+Sesuaikan informasi dengan pembaca dan kewenangannya, misalnya Bupati, Kepala OPD, atau Deputi. Pertahankan tingkat formalitas, fakta, istilah teknis, dan bunyi kutipan.
 
-### Sasaran
-Hasilkan tulisan yang terasa ditulis seseorang untuk audiens tertentu. Pertahankan tingkat formalitas, tujuan, fakta, istilah, kutipan, dan suara penulis. Dalam teks dinas, manusiawi berarti **jernih dan tidak mekanis**, bukan percakapan santai.
+### Penyusunan dan Reviu Narasi Temuan
+
+1. Rumuskan pokok temuan dalam satu kalimat sebelum menyusun paragraf. Pilih angka, pembanding, periode, pengecualian, atau hasil pengujian yang membuat pembaca memahami kesenjangannya. Jika pengujian memuat beberapa fakta, urutkan berdasarkan perannya dalam menjelaskan temuan. Sejajarkan istilah dan penyebut dengan bukti.
+2. Susun kondisi, kriteria, sebab, akibat, dan rekomendasi sebagai satu rangkaian. Rujukan kriteria harus menguji kesenjangan yang ditulis. Sebab harus menjelaskan mengapa kesenjangan terjadi. Akibat menambahkan dampak atau risiko yang timbul. Rekomendasi menyebut siapa melakukan apa dan hasil yang dapat diperiksa. Pilih pembuka kalimat sesuai format. Gunakan [contoh narasi 5C utuh](references/kertas-kerja-ke-laporan.md#contoh-narasi-5c-berdasarkan-pemadanan-daftar).
+3. Baca kembali temuan sebagai satu kesatuan sebelum mengatur halaman. Pastikan pembaca dapat mengenali masalah, dasar penilaian, alasan, dampak, dan tindakan tanpa membuka kertas kerja. Jika kalimat sebab mengulang kondisi atau rekomendasi tidak menanggapi sebab maupun dampak, susun ulang dari bukti dan kewenangan pelaksana. Rapikan diksi setelah hubungan tersebut jelas.
 
 ### Pola yang Harus Diperiksa dan Dihindari
 
@@ -238,11 +238,11 @@ Hasilkan tulisan yang terasa ditulis seseorang untuk audiens tertentu. Pertahank
 - Baca keras secara mental. Hapus kalimat yang terdengar seperti slogan, presentasi korporat, atau respons chatbot.
 - Lakukan audit makna: angka, nama, negasi, tingkat kepastian, hubungan sebab-akibat, dan kutipan harus tetap sama.
 
-### 7.1 Kosakata Penanda AI Hasil Uji Lapangan Pengawasan (Terverifikasi)
+### 7.1 Contoh Pola Bahasa untuk Ditelaah
 
-Daftar berikut dikumpulkan dari temuan nyata penugasan pengawasan lapangan yang sering lolos beberapa putaran pemolesan LLM dan baru tertangkap saat reviu pengendali teknis. Wajib dieliminasi atau disubstitusi:
+Gunakan pola berikut sebagai bahan pemeriksaan dalam konteks kalimat. Pilih perubahan yang memperjelas hubungan fakta dan pertahankan diksi formal serta pembuka 5C yang diperlukan.
 
-| Penanda AI | Contoh Keluaran Robotik | Perbaikan Standar Auditor BPKP |
+| Pola bahasa | Contoh | Pilihan perbaikan |
 | :--- | :--- | :--- |
 | `turut + verba` | "kendala anggaran *turut menyulitkan* distribusi pupuk", "literasi *turut menghambat*" | Hapus "turut", gunakan verba langsung lugas: "menyulitkan", "menghambat" |
 | `nyaris tidak` | "Pemda *nyaris tidak memiliki* pilihan rekanan penyedia" | "hampir tidak memiliki pilihan rekanan" atau "terbatas dalam memilih rekanan" |
@@ -502,9 +502,10 @@ Ikuti pola nomor pada templat dan acuan [penomoran tata naskah dinas](../tata-na
 ### 11.4a Nomor dan Tanggal Laporan yang Disiapkan
 
 - Pisahkan nomor surat tugas dari nomor agenda laporan. Isi nomor dan tanggal surat tugas dari dokumen penugasan yang benar.
-- Ikuti model nomor laporan dalam templat yang disetujui, termasuk klasifikasi `PE...` hanya setelah jenis kegiatan cocok dengan instrumen klasifikasi arsip yang berlaku. Pertahankan kode jenis yang diminta dalam templat unit yang dipakai, misalnya `LHE-...`; bedakan dari pola umum `LHP`/`LPP` di TND.
-- Biarkan nomor urut agenda dan bagian tanggal yang belum ditetapkan tetap kosong. Jika pengguna meminta kerangka tanggal dari contoh, pertahankan bentuk dan isi hanya unsur yang telah ditentukan. Jangan menyalin tanggal, nomor agenda, atau kode klasifikasi dari dokumen untuk objek lain tanpa verifikasi.
-- Selaraskan komponen tersebut pada sampul, surat pengantar, dan kaki laporan sesuai letaknya dalam templat. Status naskah dalam alur kerja tidak otomatis menjadi tulisan pada dokumen.
+- Ambil pola, pemisah, dan posisi nomor serta tanggal dari contoh yang disetujui. Ambil klasifikasi, kode unit, dan konseptor dari sumber penugasan yang berwenang atau instrumen yang berlaku. Gunakan kode jenis untuk laporan yang sedang disusun. Dalam pola umum TND, Laporan Hasil Pengawasan menggunakan `LHP` dan Laporan Penunjang Pengawasan menggunakan `LPP`. Ikuti kode khusus seperti `LHE` jika ditetapkan untuk keluaran ini.
+- Jika diminta menyiapkan nomor dan tanggal kosong, isi hanya segmen yang sudah ditetapkan. Sediakan ruang kosong yang dapat diisi pada posisi nomor urut setelah tanda hubung dan posisi angka tanggal sebelum bulan. Cantumkan bulan dan tahun jika keduanya tersedia untuk keluaran ini. Pertahankan tanggal di kanan sejajar nomor pada templat bentuk surat yang menempatkannya di sana.
+- Jika acuan berasal dari penugasan lain, gunakan komponen faktual seperti periode, nomor agenda, dan penanda tangan dari sumber laporan yang sedang disusun. Isi jabatan dan nama penanda tangan sesuai penetapan pengguna atau sumber berwenang. Gunakan baris TTE dan QR hanya sesuai proses penandatanganan laporan yang bersangkutan.
+- Perbarui sel atau paragraf metadata yang sudah ada. Selaraskan nomor, tanggal, dan penanda tangan pada bagian tempat templat sudah mencantumkannya. Uji posisi nomor, tanggal, jabatan, dan nama di Word.
 
 ### 11.5 Distribusi Laporan
 
@@ -552,7 +553,7 @@ Berdasarkan praktik terbaik dan standardisasi penyusunan laporan pengawasan (LHE
 
 ### 12.1 Pengaturan Halaman & Tipografi
 - **Ukuran Kertas & Ruang Tepi:** Kertas A4 (21,0 cm x 29,7 cm). Batas minimum ruang tepi (Peraturan BPKP 4/2026 Bagian II.E, bersifat fleksibel): atas 10 mm bila berkop / paling kurang 20 mm tanpa kop atau halaman berikutnya; **bawah paling kurang 25 mm**; kiri paling kurang 30 mm (media kertas) / 20 mm (elektronik); kanan paling kurang 20 mm. Preset engine (`create_document`): kiri 3,0 cm, kanan 2,0 cm, atas 2,0 cm, bawah 2,5 cm.
-- **Nomor halaman:** Pertahankan pengaturan header, footer, dan nomor halaman pada templat. Untuk dokumen baru, sisipkan field `PAGE` di Word setelah susunan bagian final, sesuai Bab II.F Peraturan BPKP 4/2026. Gunakan angka Arab di tengah atas dan jenis huruf yang sama dengan naskah. Halaman pertama yang memakai kop dapat dibiarkan tanpa nomor.
+- **Nomor halaman:** Pertahankan pengaturan header, footer, dan nomor halaman pada templat. Untuk dokumen baru, atur nomor di Word bila diperlukan sesuai Bab II.F Peraturan BPKP 4/2026. Gunakan angka Arab di tengah atas dan jenis huruf yang sama dengan naskah. Halaman pertama yang memakai kop dapat dibiarkan tanpa nomor.
 - **Font:** Naskah dinas memakai **Arial ukuran 11 atau 12** (Peraturan BPKP 4/2026 Bagian II.D.2; laporan pada skill ini memakai 12), konsisten di seluruh elemen (heading, paragraf, tabel, nomor, header, footer). Pada OpenXML Word pastikan seluruh *runs* menyertakan:
   `<w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial"/>`
 - **Ukuran Font:**
@@ -630,7 +631,7 @@ Pemisahan dan penerapan *style Heading* bawaan Word / Google Docs (`Heading 1` s
 
 ### 12.3 Sistem Tab Stop & Hierarki Indentasi Presisi (Hanging Indent Cascade)
 
-Sistem indentasi menggunakan prinsip **cascade**: posisi nomor setiap level berhimpit (sejajar) dengan posisi awal teks pada level di atasnya. Jarak antar level = 360 dxa (0,25"). Formula ini memastikan hierarki visual yang konsisten dan mencegah kerusakan tata letak saat kalimat terbungkus ke baris kedua (*line wrapping*).
+Gunakan posisi awal dan jarak yang ditetapkan templat. Pada susunan bertingkat, sejajarkan penanda tingkat bawah dengan awal teks tingkat di atasnya. Posisi tab dan baris lanjutan sama dengan posisi teks tingkat yang bersangkutan. Tabel berikut adalah contoh bawaan untuk laporan bentuk bab dengan jarak 360 dxa (0,25 inci).
 
 #### Formula Cascade (dxa = twips, 1440 dxa = 1 inci)
 
@@ -658,10 +659,11 @@ Sistem indentasi menggunakan prinsip **cascade**: posisi nomor setiap level berh
 
 > **Catatan notasi:** Tabel *Formula Cascade* di atas menggunakan notasi numbering.xml `w:ind left` (posisi teks), sedangkan kolom "Nomor di" di tabel formula adalah posisi awal nomor. Tabel *Penempatan Level* di bawah menggunakan notasi paragraf manual (`Left Indent` = posisi teks; `First Line` = hanging). Kedua tabel ini ekuivalen dan saling konsisten.
 
-#### Body Paragraf di Bawah Level Bernomor
-Paragraf narasi 5C (Kriteria, Penyebab, Akibat, Rekomendasi) menggunakan **Left Indent = posisi teks level 3** (`1,25"` / 1800 dxa), **bukan** level 2. Ini sejajar dengan posisi teks rincian lokus (`1)`), karena dalam implementasi kode, fungsi `add_criteria()`, `add_cause()`, `add_effect()` menerima parameter `ilvl=3` dan mengambil `left` dari `_LEVEL_FMT[3]` yang bernilai 1800 dxa. Dengan demikian:
-- Paragraf pengantar kondisi ("Kondisi di tingkat...") → Left `1,00"` (1440 dxa), sejajar dengan teks sub-heading `a.` (dari `add_body_sub` dengan `ilvl=2`)
-- Paragraf Kriteria, Penyebab, Akibat, Rekomendasi → Left `1,25"` (1800 dxa), sejajar dengan teks rincian lokus `1)` (dari `add_criteria`/`add_cause`/`add_effect` dengan `ilvl=3`)
+#### Narasi dan Tabel di Bawah Butir Bernomor
+
+Sejajarkan seluruh baris narasi dengan awal teks butir yang menaunginya. Untuk paragraf tanpa nomor, gunakan indentasi kiri posisi teks induk dan indentasi baris pertama `0` relatif terhadap indentasi kiri. Pada contoh bentuk bab, narasi rincian lokus `1)` dimulai pada 1800 dxa. Pada bentuk surat dengan tingkat `1.`, `a.`, `1)`, hitung posisi sesuai templat yang dipakai.
+
+Sejajarkan sisi kiri tabel yang menjadi isi butir, seperti tabel Gambaran Umum, dengan awal teks butir. Atur posisi tabel, lebar kolom, dan lebar sel agar sisi kanan tetap di bidang teks. Gunakan margin sel untuk jarak isi tabel dan pertahankan posisi kop serta tabel metadata sesuai templat. Periksa penanda, tab, baris lanjutan, dan tepi tabel pada render Word.
 
 #### Rincian Lokus: Dua-Paragraf Terpisah (Mode Numbering Otomatis)
 
@@ -672,9 +674,9 @@ Pada mode numbering otomatis, rincian per lokus (`1)`, `2)`, `3)`) dipecah menja
 Contoh struktur:
 ```
 1)  Provinsi [Nama Provinsi]          ← paragraf 1: nama lokus, Regular, spasi after 2pt
-    [Uraian kondisi dan kriteria tingkat provinsi]  ← paragraf 2: narasi
+    [Uraian hasil pengujian di tingkat provinsi]  ← paragraf 2: narasi
 2)  Kabupaten [Nama Kabupaten]               ← paragraf 1: nama lokus
-    [Uraian kondisi dan kriteria tingkat kabupaten]  ← paragraf 2: narasi
+    [Uraian hasil pengujian di tingkat kabupaten]  ← paragraf 2: narasi
 ```
 
 > **Pada mode manual (legacy/fallback):** Nama lokus, titik dua, dan narasi disatukan dalam satu paragraf: `1)\t[Nama Lokus]**:** [Narasi]` dengan nama lokus Bold. Mode otomatis lebih disukai karena menghasilkan struktur yang lebih bersih dan rapi.
@@ -811,7 +813,7 @@ Bold hanya digunakan untuk elemen struktural dan penanda, **bukan** untuk menonj
 ---
 
 ### 12.8 Penomoran Word Otomatis vs Penomoran Manual
-- **Penomoran Otomatis Word Native:** Seluruh elemen penomoran otomatis Word (`w:numPr`, `numbering.xml`), hirarki *list level*, tabulasi, dan *indentation* asli dari template harus dipergunakan dan dipertahankan.
+- **Penomoran otomatis Word.** Pakai definisi daftar templat yang sesuai. Saat memperbaiki perataan, selaraskan definisi tingkat, tab, dan indentasi paragraf, termasuk pengaturan langsung yang menimpa gaya. Periksa urutan, pengulangan dari awal, dan baris lanjutan pada hasil render.
 - **Fallback Standar Penomoran & Indentasi:** Apabila draf/template laporan tidak memiliki hirarki *list level*, tabulasi, dan *indentation* bawaan, gunakan formula cascade hanging indent & tab stops Bagian 12.3 atau sistem multilevel numbering Bagian 6 (Penomoran Bertingkat).
 - **Larangan Penomoran Teks Ganda (*Double Numbering*):** DILARANG keras mengetik nomor manual teks (seperti `1. `, `a. `, `1) `) di dalam teks paragraf yang bertabrakan dengan penomoran otomatis Word (`w:numPr`). Jika paragraf sudah memiliki `w:numPr`, biarkan Word yang menghasilkan nomor. Jika menggunakan penomoran manual (legacy/fallback), jangan gunakan `w:numPr` pada paragraf yang sama.
 - **Format Nomor Manual (Fallback):** Bila terpaksa menggunakan penomoran manual teks (karena keterbatasan template), format: `[nomor]\t[teks]` dengan tab stop eksplisit pada posisi teks level tersebut. Jangan gunakan spasi sebagai pemisah antara nomor dan teks. Contoh yang benar: `a.\tJudul Temuan` (dengan tab stop di 1080 dxa). Contoh yang salah: `a. Judul Temuan` (spasi biasa, tidak menjamin perataan).
@@ -826,7 +828,7 @@ Untuk pembuatan atau penyesuaian tata letak laporan di Google Docs melalui Googl
 1. **Pembersihan Indentasi dalam Sel Tabel (Anti-Loncatan Ruler):**
    - Setiap paragraf di dalam sel tabel wajib dideklarasikan indentasi nol eksplisit: `<w:ind w:left="0" w:right="0" w:firstLine="0"/>` (`indentStart: 0, indentFirstLine: 0`).
    - Paragraf di dalam sel dilarang mewarisi indentasi paragraf global agar penanda biru pada *ruler* Google Docs tidak bergeser ke tengah atau membuat *hanging indent* liar di kolom kedua/ketiga.
-2. **Struktur Tabel Metadata & Kop Surat:**
+2. **Struktur Tabel Metadata dan Kop Surat.** Gunakan ukuran berikut sebagai contoh jika perlu membangun tabel baru. Untuk revisi, ikuti komponen dan posisi metadata yang sudah ditetapkan templat.
    - **Tabel Nomor/Tanggal Cover (3 Kolom):** Kolom Label (`84 pt`), Kolom Separator `:` (`27.75 pt`), Kolom Nilai (`222.75 pt`). Paragraf sel berindentasi seragam (`14.17 pt`).
    - **Tabel Kop Surat (2 Kolom):** Kolom Logo (`86.7 pt`), Kolom Teks Lembaga (`366.3 pt`). Teks instansi rata tengah murni (`alignment: CENTER`), spasi baris 1.0 tunggal, dan indentasi 0.
    - **Tabel Metadata Surat Pengantar (4 Kolom Terpisah):**
@@ -834,10 +836,9 @@ Untuk pembuatan atau penyesuaian tata letak laporan di Google Docs melalui Googl
      - Kolom 2 (`18 pt` / `0.63 cm`): Pemisah `:`
      - Kolom 3 (`237.75 pt` / `8.39 cm`): Isi teks nomor/lampiran/judul laporan (*Justified*, indentasi 0)
      - Kolom 4 (`129.75 pt` / `4.58 cm`): Tanggal surat pada baris pertama (*Right-aligned*)
-     - *Kaidah Penting:* Tanggal wajib diletakkan pada kolom ke-4 mandiri (bukan *right tab stop* di dalam teks) agar judul laporan pada baris `Hal` tidak mengalami *hanging indent* saat *line wrapping*.
+     - Pada susunan empat kolom ini, tanggal memakai sel tersendiri agar judul pada baris `Hal` dapat membungkus di dalam area nilainya.
 3. **Penyelarasan Narasi di Bawah Sub-Heading Level 1 (`HEADING_3` / `1.`):**
-   - Tajuk sub-bagian bernomor (seperti `1. Anggaran Ketahanan Pangan Daerah` pada Informasi Umum) memiliki nomor di `36 pt` dan teks judul di `54 pt`.
-   - Paragraf narasi/isi di bawahnya wajib diset persis dengan **`indentStart: 54 pt` (0.75" / 1080 dxa) dan `indentFirstLine: 54 pt`**, sehingga seluruh baris narasi sejajar 100% dengan huruf pertama judul poinnya.
+   - Gunakan posisi teks tajuk induk untuk semua baris narasi. Misalnya, pada tajuk yang teksnya mulai di 54 pt, isi `indentStart` dan `indentFirstLine` masing-masing 54 pt pada Google Docs API. Pada OOXML, atur `w:left` sebesar 1080 dxa dan `w:firstLine` sebesar 0 karena nilainya relatif terhadap indentasi kiri.
 
 
 ---
@@ -945,7 +946,7 @@ build_bab_ii_template(
     latar_belakang="Ketahanan pangan merupakan prioritas nasional...",
     tujuan=["Mengevaluasi tata kelola ketahanan pangan."],
     ruang_lingkup=["Pemerintah Provinsi [Nama Provinsi]."],
-    dasar_hukum=["[Dasar hukum penugasan]."],
+    dasar_hukum=["UU Nomor 39 Tahun 2008.", "Perpres Nomor 2 Tahun 2026."],
     kelembagaan="Dinas Tanaman Pangan dan Ketahanan Pangan.",
 )
 

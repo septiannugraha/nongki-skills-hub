@@ -1,8 +1,8 @@
 # Kaidah bahasa Indonesia untuk penyuntingan mandiri
 
-Referensi ini mencakup pemeriksaan rutin tesis dan laporan pengawasan. Skill tidak bergantung pada skill ejaan lain. Untuk kasus yang belum tercakup atau meragukan, periksa langsung [EYD V Badan Bahasa](https://ejaan.kemdikbud.go.id/) untuk ejaan dan [KBBI Daring](https://kbbi.kemdikbud.go.id/) untuk bentuk serta makna kata. Jangan mengaku telah memverifikasi daring jika belum membuka sumbernya. Struktur dan format institusi tetap mengikuti ketentuan dokumen terkait.
+Referensi ini mencakup pemeriksaan rutin tulisan bahasa Indonesia. Skill tidak bergantung pada skill ejaan lain. Untuk kasus yang belum tercakup atau meragukan, periksa langsung [EYD V Badan Bahasa](https://ejaan.kemdikbud.go.id/) untuk ejaan dan [KBBI Daring](https://kbbi.kemdikbud.go.id/) untuk bentuk serta makna kata. Jangan mengaku telah memverifikasi daring jika belum membuka sumbernya. Struktur dan format institusi mengikuti ketentuan dokumen terkait.
 
-Kaidah ini berlaku untuk kedua jenis naskah. Penyebutan preferensi minim tanda baca hanya merujuk pada mode tesis. Laporan pengawasan memakai tanda baca berdasarkan fungsi tanpa target pengurangan dan tanpa pertimbangan detektor.
+Gunakan kaidah ini sesuai ragam tulisan. Ragam formal mengikuti bentuk baku, sedangkan dialog, pesan, atau tulisan kreatif dapat mempertahankan pilihan nonbaku yang disengaja. Terapkan preferensi tanda baca pada naskah yang dimaksud tanpa mengubah makna.
 
 ## Huruf dan penulisan kata
 
@@ -22,11 +22,13 @@ Kaidah ini berlaku untuk kedua jenis naskah. Penyebutan preferensi minim tanda b
 
 ## Koma dan konjungsi
 
-- Dua unsur sederhana dihubungkan tanpa koma, misalnya `kompetensi dan objektivitas`. Perincian tiga unsur atau lebih menggunakan koma, misalnya `audit, reviu, dan evaluasi`.
+Untuk rincian, rujuk [TBBBI §8.2.2](https://repositori.kemendikdasmen.go.id/16351/) untuk fungsi dan [EYD V, Tanda Koma](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/) untuk tanda baca.
+
+- Identifikasi unsur dan tingkat perinciannya. Hubungkan dua unsur sederhana secara langsung, misalnya `kompetensi dan objektivitas`. Pisahkan unsur dalam perincian datar, misalnya `audit, reviu, dan evaluasi`. Koma pengapit aposisi atau sisipan tetap mengikuti fungsinya.
 - Pertahankan koma sebelum konjungsi pertentangan yang memerlukannya, misalnya `tetapi`, `melainkan`, dan `sedangkan`.
 - Penghubung antarkalimat seperti `Namun,` dan `Oleh karena itu,` diikuti koma. Jika penghubung tidak diperlukan, hapus seluruh frasanya dengan tetap menjaga hubungan gagasan, bukan hanya menghapus koma.
 - Anak kalimat yang mendahului induk kalimat menggunakan koma, misalnya `Jika bukti belum cukup, simpulan belum dapat ditetapkan.` Jika urutannya dibalik, tulis `Simpulan belum dapat ditetapkan jika bukti belum cukup.`
-- Jangan memisahkan subjek dari predikat atau predikat dari objek hanya karena terasa perlu jeda. Koma pada sisipan atau aposisi ditentukan oleh struktur, bukan jumlah kata.
+- Gunakan koma pengapit pada sisipan atau aposisi tambahan. Untuk keterangan pembuka, gunakan koma bila membantu mencegah salah baca. Pertahankan hubungan langsung antara subjek dan predikat atau predikat dan objek.
 - `Dan` menghubungkan unsur setara. `Serta` dapat menyatakan penambahan atau penyertaan sesuai konteks. Jangan menganggap `serta` selalu menetapkan hierarki kepentingan atau wajib dipakai pada setiap perincian bertingkat. Hindari gandengan `dan serta` yang redundan.
 - Gunakan konjungsi sesuai hubungan yang didukung sumber. Jangan mengubah penambahan menjadi akibat, hubungan menjadi sebab, atau kontras menjadi kesetaraan demi variasi kalimat.
 
@@ -35,8 +37,9 @@ Kaidah ini berlaku untuk kedua jenis naskah. Penyebutan preferensi minim tanda b
 - Akhiri kalimat pernyataan lengkap dengan titik. Jangan memecah kalimat pada singkatan, bilangan, atau sitasi ketika menghitung panjang kalimat.
 - Titik dua dapat mengantar rincian setelah pernyataan lengkap. Jangan memisahkan predikat dan pelengkap langsung dengan titik dua. Tulis `Berkas meliputi laporan dan lampiran.` Hindari `Berkas meliputi: laporan dan lampiran.`
 - Pertahankan titik dua pada label, judul sumber, kutipan, atau format wajib jika diperlukan. Preferensi minim titik dua diterapkan melalui restrukturisasi prosa.
+- Jika penulis memilih narasi tanpa titik koma dan titik dua hanya untuk pengantar daftar, gunakan konjungsi yang sesuai hubungan makna atau susun kalimat utuh. Jangan mengganti tanda secara mekanis hingga kalimat terputus. Pertahankan tanda pada daftar, label wajib, kutipan, angka, dan unsur yang disalin apa adanya sesuai fungsinya. Ini preferensi redaksi, bukan larangan umum EYD.
 - Gunakan tanda hubung pada kata ulang dan bentuk lain yang memerlukannya, misalnya `masing-masing` dan `ke-2`. Bedakan tanda hubung dari en dash dan em dash.
-- Em dash dihindari sebagai preferensi pengguna. En dash boleh sesuai fungsinya dan pedoman dokumen. Jangan menyatakan bahwa EYD melarang em dash atau menganggap semua bentuk tanda pisah bisa saling menggantikan. Dalam rentang naskah dinas, gunakan `s.d.` bila itu konvensi yang diterapkan.
+- Dalam naskah pengguna ini, ganti em dash (`—`) dan en dash (`–`) yang berfungsi sebagai tanda pisah dengan tanda hubung pendek ASCII (`-`, U+002D). Tulis tanpa spasi pada rentang (`33-42 relawan`) dan satu spasi pada kedua sisinya pada sisipan atau pemisah (`Tim - setelah verifikasi - menyampaikan hasilnya`). Pertahankan `sampai dengan`, `s.d.`, tanda minus, dan unsur yang harus disalin persis sesuai fungsinya. Untuk penerapan ketat EYD V, gunakan [tanda pisah sesuai kaidah resmi](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-pisah/). Ikuti format wajib dokumen.
 - Gunakan tanda petik untuk kutipan langsung dan pertahankan teks sumber. Tempat tanda baca di sekitar petikan ditentukan oleh apakah petikan berupa kalimat langsung atau bagian dari kalimat pengutip; jangan memindahkan semua titik ke dalam petik secara otomatis.
 
 ## Kalimat dan pemeriksaan akhir
@@ -46,4 +49,4 @@ Kaidah ini berlaku untuk kedua jenis naskah. Penyebutan preferensi minim tanda b
 3. Periksa kesejajaran perincian, pasangan konjungsi, negasi, syarat, tingkat kepastian, dan cakupan penilaian.
 4. Periksa kapital, imbuhan/kata depan, partikel, singkatan, angka, istilah, pemformatan, dan tanda baca setelah perubahan gaya selesai.
 5. Bandingkan kembali fakta, sitasi, dan makna dengan sumber. Lindungi nama diri, kutipan, bibliografi, data, rumus, kode, serta URL dari perubahan otomatis.
-6. Baca paragraf secara utuh. Minim koma dan kalimat ringkas tetap harus menghasilkan bahasa yang baku, mengalir, dan mudah dipahami. Tidak ada target nol tanda baca atau batas kata wajib.
+6. Baca paragraf secara utuh. Gunakan panjang kalimat dan tanda baca yang paling sesuai dengan hubungan gagasan dan kebutuhan pembaca.
